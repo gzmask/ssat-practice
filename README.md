@@ -7,7 +7,7 @@ A local React + TypeScript trainer. The first visit goes straight to ten flashca
 Use a current Node.js (22.12+ or newer; tested with Node 26) and npm. In Terminal:
 
 ```sh
-cd /Users/I502158/personal/MaiaHighSchoolApp/ssat-practice
+cd ~/personal/MaiaHighSchoolApp/ssat-practice
 npm ci
 npm run build
 npm run preview -- --port 4173 --strictPort
