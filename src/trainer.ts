@@ -1,3 +1,4 @@
+import type { VerbalState } from './verbal'
 import { createEmptyCard, fsrs, Rating, type Card } from 'ts-fsrs'
 import { analogies, bySense, items, senses, type Item } from './content'
 
@@ -31,6 +32,7 @@ export interface Round {
   before: Card | null
 }
 export interface Data {
+  verbal?: VerbalState
   revision: number
   ratings: Record<string, Level>
   cards: Record<string, Card>
@@ -86,7 +88,7 @@ export class ActiveClock {
     this.since ??= now
   }
 }
-function shuffle<T>(source: T[], random: () => number) {
+export function shuffle<T>(source: T[], random: () => number) {
   const result = [...source]
   for (let i = result.length - 1; i > 0; i--) {
     const j = Math.floor(random() * (i + 1))

@@ -1,12 +1,19 @@
 import { createRoot } from 'react-dom/client'
 import App from './App'
 import { begin } from './trainer'
+import { readPlan } from './verbal'
 import { load, save } from './store'
 import './styles.css'
 
 async function open() {
   const s = await load()
-  const ready = s.revision ? s : await save(s, begin(s, 'check'))
+  const plan = readPlan(location.hash)
+  let ready = s
+  if (plan) {
+    if (plan !== s.verbal?.plan)
+      ready = await save(s, { ...s, verbal: { ...s.verbal, past: s.verbal?.past ?? [], plan } })
+    history.replaceState(null, '', '#verbal')
+  } else if (!s.revision) ready = await save(s, begin(s, 'check'))
   createRoot(document.getElementById('root')!).render(<App initial={ready} />)
 }
 void open().catch(() => {

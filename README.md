@@ -52,6 +52,15 @@ Open `https://YOUR_MAC_IP:4175/` without warnings. Optionally use Share → Add 
 
 **Storage is per device, browser and origin**, including protocol, host and port. A Home Screen app may also have its own storage. The Mac will not automatically see iPad scores. Check Progress on the study device or move a backup. Before changing addresses, switching from HTTP to HTTPS, changing browsers or clearing data, use Settings → Save backup. Avoid private browsing. There is no cloud recovery.
 
+## Verbal practice
+
+Open **Verbal** from the main navigation. A study link opens the paper review directly. On a Home Screen installation with separate storage, choose **Verbal → Use a study link** and paste the original link. Without a plan, focus practice draws from all 60 skills.
+
+- The paper groups are fixed: **Missed**, **Skipped**, and **Guessed** (correct but uncertain). Count a question only once, using a marked miss or blank ahead of a note about unfamiliar words. Study notes and drills use the paper numbers but new examples, choices and explanations. They are not a reproduction or scoring key.
+- Focus rounds give immediate feedback on up to ten skills, starting with untried skills, then recent difficulties. Mark lucky answers **I guessed**. Retry uses the alternate form. Two consecutive correct answers without guessing, one per form, make a skill secure. A new miss, skip or guess puts it back in practice. Mixed practice also picks up new trouble spots from the full section.
+- Full section gives 30 minutes for 30 synonyms and 30 analogies. Navigate, clear answers and flag guesses before submitting. The deadline persists across tabs and reloads; after time expires the next visit submits any blanks as skips. Results count correct answers, not a scaled score. Progress and backups include verbal work separately from scheduled vocabulary.
+- The personal plan is a URL fragment, not sent to Pages. The app saves it locally and removes the code from the address bar. Anyone with the original link can see the paper groups; keep it and backups private. Never commit a personal plan or scans. The public content in `src/verbalBank.ts` has two original five-choice forms per skill.
+
 ## Practice and review
 
 - Think of a synonym aloud, then reveal and compare. The two examples are close answers, not the only valid responses. Self-grades prioritize unsure → new → known. They do not schedule reviews. The first check offers five questions; later checks can be shorter as you finish the list or approach the daily limit.

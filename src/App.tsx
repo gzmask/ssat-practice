@@ -10,6 +10,7 @@ import {
 import {
   ArrowRight,
   ArrowLeft,
+  Target,
   BookOpen,
   ChartNoAxesColumn,
   Check,
@@ -51,13 +52,17 @@ import {
 } from './trainer'
 import { backup, restore, save } from './store'
 
-type Page = 'Practice' | 'Progress' | 'Settings'
+import Verbal, { VerbalProgress } from './VerbalPage'
+import { readPlan } from './verbal'
+
+type Page = 'Practice' | 'Verbal' | 'Progress' | 'Settings'
 type Update = (s: Data) => Data
 type Edit = (change: Update) => void
 type SessionProps = { s: Data; r: Round; edit: Edit }
 type Start = (mode: Mode, focus?: string[]) => void
 const pages = [
   ['Practice', BookOpen],
+  ['Verbal', Target],
   ['Progress', ChartNoAxesColumn],
   ['Settings', Settings],
 ] as const
@@ -80,7 +85,7 @@ function Header({ page, go }: { page: Page; go: (p: Page) => void }) {
     <header>
       <div className="bar">
         <button className="brand" onClick={() => go('Practice')} aria-label="Wordtrail home">
-          <img width="40" height="40" src={import.meta.env.BASE_URL + "fox.svg"} alt="" />
+          <img width="40" height="40" src={import.meta.env.BASE_URL + 'fox.svg'} alt="" />
           Wordtrail
         </button>
         <nav aria-label="Main">
@@ -99,7 +104,14 @@ function Header({ page, go }: { page: Page; go: (p: Page) => void }) {
   )
 }
 function Landscape() {
-  return <img className="landscape" src={import.meta.env.BASE_URL + "trail.svg"} alt="" draggable={false} />
+  return (
+    <img
+      className="landscape"
+      src={import.meta.env.BASE_URL + 'trail.svg'}
+      alt=""
+      draggable={false}
+    />
+  )
 }
 function Meter({ r }: { r: Round }) {
   const index = r.index + Number(!r.feedback)
@@ -304,7 +316,7 @@ function Summary({ s, r, edit, start }: SessionProps & { start: Start }) {
   return (
     <div className="summary">
       <section className="card recap">
-        <img src={import.meta.env.BASE_URL + "fox.svg"} alt="" width="64" />
+        <img src={import.meta.env.BASE_URL + 'fox.svg'} alt="" width="64" />
         <h1>{checked ? 'Quick check complete' : total + ' of ' + answers.length + ' correct'}</h1>
         {checked ? (
           <div className="counts">
@@ -442,6 +454,7 @@ function Hub({ s, edit, start, go }: { s: Data; edit: Edit; start: Start; go: (p
           Resume {r.mode === 'check' ? 'quick check' : labels[r.mode].toLowerCase()}
         </button>
       )}
+      {action('Verbal practice', 'Focus drills or a 30-minute section', Target, () => go('Verbal'))}
       {action(
         labels.review,
         count
@@ -494,6 +507,7 @@ function Progress({ s }: { s: Data }) {
   return (
     <div className="report">
       <h1>Progress</h1>
+      {s.verbal && <VerbalProgress v={s.verbal} />}
       <section className="card">
         <h2>Word collection</h2>
         <p>
@@ -679,7 +693,7 @@ function SettingsPage({ s, edit }: { s: Data; edit: Edit }) {
 }
 
 export default function App({ initial }: { initial: Data }) {
-  const [page, setPage] = useState<Page>('Practice')
+  const [page, setPage] = useState<Page>(location.hash === '#verbal' ? 'Verbal' : 'Practice')
   const [s, render] = useState(initial)
   const [error, setError] = useState('')
   const state = useRef(initial)
@@ -698,7 +712,16 @@ export default function App({ initial }: { initial: Data }) {
   const active = page === 'Practice' && r && !s.paused
   const complete = r && r.index === r.queue.length && !r.feedback
   const timed = active && !complete && r.mode !== 'check' && !r.feedback
-  const step = [page, active ? r.mode : 'home', r?.index, r?.revealed, r?.feedback].join('-')
+  const verbalSession = s.verbal?.session
+  const step = [
+    page,
+    active ? r.mode : 'home',
+    r?.index,
+    r?.revealed,
+    r?.feedback,
+    verbalSession?.index,
+    verbalSession?.phase,
+  ].join('-')
   const main = useRef<HTMLElement>(null)
   const clock = useRef(new ActiveClock())
   const checkpoint = useCallback(() => {
@@ -729,6 +752,21 @@ export default function App({ initial }: { initial: Data }) {
     const id = setInterval(() => tick((n) => n + 1), 10000)
     return () => clearInterval(id)
   }, [active])
+  useEffect(() => {
+    // Opening a study link in an existing tab changes only the fragment.
+    function openPlan() {
+      const plan = readPlan(location.hash)
+      if (!plan && location.hash !== '#verbal') return
+      if (timed) checkpoint()
+      if (plan) {
+        edit((d) => ({ ...d, verbal: { ...d.verbal, past: d.verbal?.past ?? [], plan } }))
+        history.replaceState(null, '', '#verbal')
+      }
+      setPage('Verbal')
+    }
+    window.addEventListener('hashchange', openPlan)
+    return () => window.removeEventListener('hashchange', openPlan)
+  }, [checkpoint, edit, timed])
   function go(p: Page) {
     if (active) {
       if (timed) checkpoint()
@@ -738,6 +776,8 @@ export default function App({ initial }: { initial: Data }) {
           : { ...d, paused: true },
       )
     }
+    if (p === 'Verbal' || location.hash === '#verbal')
+      history.replaceState(null, '', p === 'Verbal' ? '#verbal' : location.pathname)
     setPage(p)
   }
   const start: Start = (mode, focus) => {
@@ -762,6 +802,7 @@ export default function App({ initial }: { initial: Data }) {
         </button>
       </section>
     )
+  else if (page === 'Verbal') content = <Verbal state={s.verbal} edit={edit} />
   else if (page === 'Progress') content = <Progress s={s} />
   else if (page === 'Settings') content = <SettingsPage s={s} edit={edit} />
   else if (!active) content = <Hub s={s} edit={edit} go={go} start={start} />
@@ -786,7 +827,7 @@ export default function App({ initial }: { initial: Data }) {
       <Header page={page} go={go} />
       <main tabIndex={-1} ref={main}>
         {content}
-        {page !== 'Practice' && (
+        {page !== 'Practice' && page !== 'Verbal' && (
           <button className="quiet" onClick={() => go('Practice')}>
             <ArrowLeft />
             Back to practice

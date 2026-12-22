@@ -9,7 +9,7 @@
     "preview": "vite preview",
     "ipad": "IP=$(ipconfig getifaddr en0) && npm run build && vite preview --host \"$IP\" --port 4175 --strictPort --bypass-lock",
     "lint": "eslint .",
-    "test": "vitest run tests/trainer.test.ts",
+    "test": "vitest run tests/*.test.ts",
     "test:browser": "npm run build && playwright test"
   },
   "dependencies": {

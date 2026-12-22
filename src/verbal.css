@@ -1,0 +1,254 @@
+.verbal {
+  --gold: #f5c787;
+  overflow-wrap: anywhere;
+}
+.verbal .v-hero {
+  background: #194d3e;
+  color: white;
+  isolation: isolate;
+  position: relative;
+}
+.v-hero img {
+  position: absolute;
+  bottom: -1px;
+  right: 0;
+  width: 66%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 61% bottom;
+  z-index: -1;
+  mask-image: linear-gradient(90deg, transparent, #000 75%);
+}
+.v-hero h1 {
+  font: 550 clamp(1.7rem, 5vw, 2.2rem)/1.2 var(--serif);
+  margin: 5px 0 20px;
+}
+.v-kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  font-size: 0.71rem;
+  color: #ffe2b5;
+  font-weight: 720;
+}
+.v-hero p:not(.v-kicker) {
+  font-size: 0.9rem;
+}
+.verbal progress {
+  display: block;
+  appearance: none;
+  height: 7px;
+  border: none;
+  background: var(--line);
+  width: 100%;
+  border-radius: 6px;
+  overflow: hidden;
+  --fill: var(--accent);
+}
+.verbal progress::-webkit-progress-bar {
+  background: transparent;
+}
+.verbal progress::-webkit-progress-value {
+  background: var(--fill);
+}
+.verbal progress::-moz-progress-bar {
+  background: var(--fill);
+}
+.v-hero progress {
+  --fill: var(--gold);
+  width: 44%;
+  margin-top: 9px;
+  background: #ffffff40;
+}
+.v-plan,
+.v-round {
+  display: grid;
+  gap: 14px;
+}
+.v-plan h2,
+.v-notes > summary,
+.v-clock,
+.v-mark,
+.v-totals {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+}
+.v-plan h2 svg,
+.v-notes svg {
+  color: var(--accent);
+}
+.v-plan p,
+.v-notes p {
+  font-size: 0.96rem;
+}
+.v-plan small,
+.v-notes p {
+  display: block;
+  margin-top: 5px;
+}
+.v-groups,
+.v-controls {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+.v-groups button {
+  flex-direction: column;
+  gap: 3px;
+  padding: 10px 0;
+  font-size: 0.84rem;
+  border: 1px solid #dce2d7;
+  border-radius: 14px;
+  background: #f8f9f4;
+}
+.v-groups b {
+  font: 580 1.55rem var(--serif);
+}
+.v-groups button[aria-pressed='true'],
+.verbal .choices button[aria-pressed='true'] {
+  color: var(--forest);
+  background: #e5f1e6;
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+.verbal .choices [aria-pressed='true'] span,
+.v-map [aria-current] {
+  background: var(--forest);
+  color: white;
+}
+.card.v-notes,
+.card.v-map {
+  padding-block: 9px;
+}
+.v-notes > summary::after {
+  content: '+';
+  margin-left: auto;
+}
+.v-notes[open] > summary::after {
+  content: '−';
+}
+.v-notes details {
+  margin-top: 6px;
+}
+.v-notes input {
+  margin-top: 14px;
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+}
+.v-notes button.secondary {
+  margin-top: 12px;
+}
+.v-clock {
+  font-variant-numeric: tabular-nums;
+  color: var(--forest);
+}
+.v-round .row {
+  flex-wrap: wrap;
+}
+.v-round h1 {
+  margin-right: auto;
+}
+.v-round .analogy {
+  margin-top: 5px;
+}
+.v-round .question-prompt {
+  margin-top: 6px;
+}
+.v-mark,
+.v-totals {
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.v-totals {
+  margin: 12px auto;
+  font-size: 0.9rem;
+}
+.v-totals span {
+  padding: 4px 9px;
+  background: #fffefa;
+  border-radius: 10px;
+}
+.v-detail summary span {
+  margin-left: 8px;
+}
+.v-detail h3 {
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+.v-mark .quiet,
+.v-round > .quiet {
+  margin: 0;
+}
+.v-controls {
+  grid-template-columns: 1fr 1fr;
+}
+.v-map > div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(46px, 1fr));
+  gap: 6px;
+  margin-top: 10px;
+}
+.v-map button {
+  border: 1px solid var(--line);
+  font-size: 0.9rem;
+  gap: 2px;
+  padding: 0;
+}
+.v-map svg {
+  width: 14px;
+}
+@media (max-width: 540px) {
+  .verbal .card:not(.feedback, .question, .revisit, .v-map, .v-notes) {
+    padding: 18px;
+  }
+  .v-hero img {
+    width: 52%;
+    object-position: 74% bottom;
+    mask-image: linear-gradient(90deg, transparent 10%, #000 95%);
+  }
+  .v-hero h1 {
+    font-size: 1.6rem;
+  }
+  .v-hero progress {
+    width: 55%;
+  }
+  .v-groups {
+    gap: 5px;
+  }
+  .v-groups button {
+    font-size: 0.76rem;
+    border-radius: 11px;
+  }
+  .v-round {
+    gap: 10px;
+  }
+  .v-round h1 {
+    font-size: 1.32rem;
+  }
+  .v-clock {
+    gap: 4px;
+    font-size: 0.96rem;
+  }
+  .v-round .analogy {
+    font-size: clamp(1.23rem, 6vw, 1.5rem);
+  }
+  .v-plan {
+    gap: 12px;
+  }
+  .v-plan .primary,
+  .v-plan .secondary {
+    font-size: 0.96rem;
+    padding-inline: 6px;
+  }
+  .verbal .choices button {
+    gap: 10px;
+  }
+  .verbal .feedback h3 {
+    font-size: 1.35rem;
+  }
+  .verbal .feedback p {
+    font-size: 0.96rem;
+  }
+}
