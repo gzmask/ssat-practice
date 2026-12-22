@@ -1,0 +1,182 @@
+[
+  {
+    "relation": "degree",
+    "from": "warm",
+    "to": "scalding",
+    "stem": "cool",
+    "key": "freezing",
+    "others": ["breezy", "damp", "shady", "mild"],
+    "explanation": "A mild temperature becomes extreme: warm to scalding, cool to freezing."
+  },
+  {
+    "relation": "degree",
+    "from": "annoyance",
+    "to": "rage",
+    "stem": "worry",
+    "key": "terror",
+    "others": ["doubt", "relief", "patience", "surprise"],
+    "explanation": "Both feelings grow stronger: annoyance becomes rage and worry becomes terror."
+  },
+  {
+    "relation": "degree",
+    "from": "giggle",
+    "to": "roar",
+    "stem": "smile",
+    "key": "grin",
+    "others": ["wink", "frown", "nod", "blush"],
+    "explanation": "A small laugh grows into a roar of laughter; a small smile broadens into a grin."
+  },
+  {
+    "relation": "degree",
+    "from": "soaked",
+    "to": "damp",
+    "stem": "exhausted",
+    "key": "tired",
+    "others": ["sleeping", "awake", "alert", "hungry"],
+    "explanation": "Both pairs go from intense to milder: less wet, then less worn out."
+  },
+  {
+    "relation": "function",
+    "from": "compass",
+    "to": "navigate",
+    "stem": "thermometer",
+    "key": "measure",
+    "others": ["heat", "freeze", "predict", "record"],
+    "explanation": "A compass helps you navigate; a thermometer helps you measure temperature."
+  },
+  {
+    "relation": "function",
+    "from": "sieve",
+    "to": "sift",
+    "stem": "needle",
+    "key": "sew",
+    "others": ["fold", "cut", "iron", "dye"],
+    "explanation": "Each tool comes first, then its usual job: a sieve sifts and a needle sews."
+  },
+  {
+    "relation": "function",
+    "from": "anchor",
+    "to": "hold",
+    "stem": "propeller",
+    "key": "push",
+    "others": ["float", "steer", "sink", "brake"],
+    "explanation": "An anchor holds a boat in place; a propeller pushes it through the water."
+  },
+  {
+    "relation": "function",
+    "from": "erase",
+    "to": "eraser",
+    "stem": "magnify",
+    "key": "lens",
+    "others": ["window", "frame", "screen", "ruler"],
+    "explanation": "The action comes first, then the tool: an eraser erases and a lens magnifies."
+  },
+  {
+    "relation": "part–whole",
+    "from": "petal",
+    "to": "flower",
+    "stem": "spoke",
+    "key": "wheel",
+    "others": ["handlebar", "hub", "rim", "road"],
+    "explanation": "Each first item is a piece of the next: a petal belongs to a flower and a spoke to a wheel."
+  },
+  {
+    "relation": "part–whole",
+    "from": "chapter",
+    "to": "novel",
+    "stem": "inning",
+    "key": "game",
+    "others": ["team", "ball", "player", "field"],
+    "explanation": "A chapter is one section of a novel; an inning is one section of a baseball game."
+  },
+  {
+    "relation": "part–whole",
+    "from": "orchestra",
+    "to": "violinist",
+    "stem": "crew",
+    "key": "sailor",
+    "others": ["harbor", "ship", "voyage", "compass"],
+    "explanation": "The group comes first, then one member: a violinist in an orchestra or a sailor in a crew."
+  },
+  {
+    "relation": "part–whole",
+    "from": "keyboard",
+    "to": "key",
+    "stem": "staircase",
+    "key": "step",
+    "others": ["floor", "hall", "roof", "door"],
+    "explanation": "The whole comes first, then a repeating part: keys make up a keyboard and steps make up a staircase."
+  },
+  {
+    "relation": "synonym",
+    "from": "vigilant",
+    "to": "alert",
+    "stem": "timid",
+    "key": "shy",
+    "others": ["brave", "careful", "gentle", "calm"],
+    "explanation": "Each word is followed by a close synonym: vigilant means alert and timid means shy."
+  },
+  {
+    "relation": "synonym",
+    "from": "fortify",
+    "to": "strengthen",
+    "stem": "evade",
+    "key": "avoid",
+    "others": ["defend", "notice", "confront", "follow"],
+    "explanation": "Each verb leads to one with the same meaning: fortify means strengthen and evade means avoid."
+  },
+  {
+    "relation": "synonym",
+    "from": "novice",
+    "to": "beginner",
+    "stem": "synopsis",
+    "key": "summary",
+    "others": ["title", "chapter", "review", "author"],
+    "explanation": "A novice is a beginner; a synopsis is a summary. Each second noun restates the first."
+  },
+  {
+    "relation": "synonym",
+    "from": "plausible",
+    "to": "credible",
+    "stem": "impeccable",
+    "key": "flawless",
+    "others": ["fashionable", "strict", "talented", "ordinary"],
+    "explanation": "Each pair has similar meanings: believable in the first pair, free of mistakes in the second."
+  },
+  {
+    "relation": "antonym",
+    "from": "scarce",
+    "to": "abundant",
+    "stem": "rigid",
+    "key": "flexible",
+    "others": ["hard", "solid", "fragile", "narrow"],
+    "explanation": "Each quality changes to its opposite: rare to plentiful, stiff to bendable."
+  },
+  {
+    "relation": "antonym",
+    "from": "expand",
+    "to": "shrink",
+    "stem": "reveal",
+    "key": "conceal",
+    "others": ["display", "explain", "discover", "announce"],
+    "explanation": "Each action is reversed: growing becomes shrinking and showing becomes hiding."
+  },
+  {
+    "relation": "antonym",
+    "from": "arrogant",
+    "to": "humble",
+    "stem": "reckless",
+    "key": "cautious",
+    "others": ["bold", "quick", "curious", "nervous"],
+    "explanation": "Both traits lead to opposites: proud to modest, careless to careful."
+  },
+  {
+    "relation": "antonym",
+    "from": "victory",
+    "to": "defeat",
+    "stem": "peace",
+    "key": "conflict",
+    "others": ["truce", "silence", "freedom", "agreement"],
+    "explanation": "A defeat is the opposite of a victory; conflict is the opposite of peace."
+  }
+]

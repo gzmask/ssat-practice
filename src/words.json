@@ -1,0 +1,2243 @@
+[
+  {
+    "id": "acclaim.noun",
+    "lemma": "acclaim",
+    "pos": "noun",
+    "cue": "for a performance",
+    "gloss": "Enthusiastic public praise.",
+    "example": "The young pianist won acclaim for her daring solo.",
+    "synonyms": ["praise", "applause"],
+    "distractors": [
+      {
+        "attention": "being noticed, not necessarily admired",
+        "fame": "being widely known",
+        "support": "help or encouragement",
+        "publicity": "exposure in the media"
+      },
+      {
+        "celebration": "a joyful event",
+        "popularity": "being liked by many",
+        "curiosity": "a desire to learn more",
+        "feedback": "comments that can be positive or negative"
+      }
+    ]
+  },
+  {
+    "id": "affluent.adjective",
+    "lemma": "affluent",
+    "pos": "adjective",
+    "gloss": "Having plenty of money and possessions.",
+    "example": "The affluent collector bought an entire gallery of paintings.",
+    "synonyms": ["wealthy", "prosperous"],
+    "distractors": [
+      {
+        "generous": "willing to share",
+        "prominent": "widely known or important",
+        "ambitious": "eager to achieve",
+        "influential": "able to shape decisions"
+      },
+      {
+        "fortunate": "favored by good luck",
+        "respected": "held in high regard",
+        "productive": "able to get a lot done",
+        "refined": "polished in manners"
+      }
+    ]
+  },
+  {
+    "id": "allege.verb",
+    "lemma": "allege",
+    "pos": "verb",
+    "gloss": "To say something is true without proving it.",
+    "example": "The neighbors allege that the factory polluted the creek.",
+    "synonyms": ["claim", "assert"],
+    "distractors": [
+      {
+        "admit": "to accept something reluctantly",
+        "prove": "to establish with evidence",
+        "suspect": "to think something may be true",
+        "report": "to give an account of events"
+      },
+      {
+        "confirm": "to verify a statement",
+        "imply": "to suggest without saying directly",
+        "predict": "to say what will happen",
+        "explain": "to make something clear"
+      }
+    ]
+  },
+  {
+    "id": "aloof.adjective",
+    "lemma": "aloof",
+    "pos": "adjective",
+    "gloss": "Keeping an emotional distance from others.",
+    "example": "Our aloof cat watched the party from a high shelf.",
+    "synonyms": ["distant", "detached"],
+    "distractors": [
+      {
+        "timid": "easily frightened",
+        "stern": "strict or serious",
+        "gloomy": "sad or dark",
+        "proud": "pleased with oneself"
+      },
+      {
+        "uneasy": "worried or nervous",
+        "clumsy": "awkward in movement",
+        "impatient": "unwilling to wait",
+        "hostile": "openly unfriendly"
+      }
+    ]
+  },
+  {
+    "id": "ambition.noun",
+    "lemma": "ambition",
+    "pos": "noun",
+    "gloss": "A strong desire to achieve something.",
+    "example": "Her ambition drove her to practice before sunrise.",
+    "synonyms": ["aspiration", "drive"],
+    "distractors": [
+      {
+        "talent": "a natural ability",
+        "confidence": "belief in your ability",
+        "opportunity": "a chance to act",
+        "reputation": "what others think of you"
+      },
+      {
+        "skill": "an ability developed with practice",
+        "success": "achieving a goal",
+        "curiosity": "a desire to know",
+        "duty": "something you must do"
+      }
+    ]
+  },
+  {
+    "id": "appease.verb",
+    "lemma": "appease",
+    "pos": "verb",
+    "gloss": "To calm someone who is angry or upset.",
+    "example": "We offered a refund to appease the angry customer.",
+    "synonyms": ["pacify", "soothe"],
+    "distractors": [
+      {
+        "persuade": "to change someone’s mind",
+        "reward": "to give a prize",
+        "amuse": "to make someone laugh",
+        "excuse": "to forgive a fault"
+      },
+      {
+        "flatter": "to give excessive compliments",
+        "defend": "to protect against attack",
+        "obey": "to do as instructed",
+        "distract": "to draw attention elsewhere"
+      }
+    ]
+  },
+  {
+    "id": "appraise.verb",
+    "lemma": "appraise",
+    "pos": "verb",
+    "gloss": "To judge the value or quality of something.",
+    "example": "An expert will appraise the silver bracelet before the auction.",
+    "synonyms": ["evaluate", "assess"],
+    "distractors": [
+      {
+        "admire": "to regard with pleasure",
+        "purchase": "to buy",
+        "restore": "to return to good condition",
+        "display": "to put on view"
+      },
+      {
+        "describe": "to tell what something is like",
+        "repair": "to fix damage",
+        "compare": "to look for differences and likenesses",
+        "select": "to choose one"
+      }
+    ]
+  },
+  {
+    "id": "arrogant.adjective",
+    "lemma": "arrogant",
+    "pos": "adjective",
+    "gloss": "Acting as if you are better than everyone else.",
+    "example": "The arrogant finalist said the other runners had no chance.",
+    "synonyms": ["conceited", "haughty"],
+    "distractors": [
+      {
+        "confident": "sure of your abilities",
+        "bossy": "fond of giving orders",
+        "bold": "willing to take risks",
+        "careless": "not paying enough attention"
+      },
+      {
+        "ambitious": "eager to succeed",
+        "stubborn": "unwilling to change your mind",
+        "rude": "impolite in general",
+        "competitive": "eager to win"
+      }
+    ]
+  },
+  {
+    "id": "asset.noun",
+    "lemma": "asset",
+    "pos": "noun",
+    "cue": "to a team",
+    "gloss": "A person or thing that is useful or valuable.",
+    "example": "Her steady aim was an asset to the archery team.",
+    "synonyms": ["advantage", "strength"],
+    "distractors": [
+      {
+        "reward": "a prize for effort",
+        "duty": "a responsibility",
+        "method": "a way to do something",
+        "goal": "a result to aim for"
+      },
+      {
+        "profit": "money earned after costs",
+        "opportunity": "a chance to act",
+        "investment": "something you put resources into",
+        "priority": "something that comes first"
+      }
+    ]
+  },
+  {
+    "id": "audacious.adjective",
+    "lemma": "audacious",
+    "pos": "adjective",
+    "gloss": "Bold enough to take a surprising risk.",
+    "example": "The climber proposed an audacious route across the ice.",
+    "synonyms": ["daring", "bold"],
+    "distractors": [
+      {
+        "clever": "quick to find solutions",
+        "confident": "sure of success",
+        "unusual": "different from the ordinary",
+        "energetic": "full of energy"
+      },
+      {
+        "impatient": "unwilling to wait",
+        "skilled": "able to do something well",
+        "stubborn": "unwilling to change course",
+        "ambitious": "eager for a major achievement"
+      }
+    ]
+  },
+  {
+    "id": "augment.verb",
+    "lemma": "augment",
+    "pos": "verb",
+    "gloss": "To add to something to make it greater.",
+    "example": "We will augment our supplies with two extra boxes of food.",
+    "synonyms": ["increase", "expand"],
+    "distractors": [
+      {
+        "measure": "to find the amount",
+        "replace": "to put something else in its place",
+        "arrange": "to put in order",
+        "combine": "to join things together"
+      },
+      {
+        "collect": "to gather in one place",
+        "distribute": "to hand out",
+        "organize": "to give a structure",
+        "maintain": "to keep at the same level"
+      }
+    ]
+  },
+  {
+    "id": "banter.noun",
+    "lemma": "banter",
+    "pos": "noun",
+    "gloss": "Friendly exchanges of teasing remarks.",
+    "example": "The twins exchanged playful banter as they cooked dinner.",
+    "synonyms": ["teasing", "joking"],
+    "distractors": [
+      {
+        "gossip": "talk about other people",
+        "debate": "a discussion of opposing views",
+        "praise": "words of admiration",
+        "advice": "guidance about what to do"
+      },
+      {
+        "complaining": "expressing dissatisfaction",
+        "chatter": "casual talk without necessarily being funny",
+        "bragging": "boasting about yourself",
+        "arguing": "disagreeing in words"
+      }
+    ]
+  },
+  {
+    "id": "belligerent.adjective",
+    "lemma": "belligerent",
+    "pos": "adjective",
+    "gloss": "Hostile and ready to fight.",
+    "example": "The belligerent skater shoved a rival and demanded a fight.",
+    "synonyms": ["aggressive", "hostile"],
+    "distractors": [
+      {
+        "generous": "willing to share",
+        "courageous": "brave in the face of danger",
+        "stubborn": "unwilling to change your mind",
+        "arrogant": "acting superior to others"
+      },
+      {
+        "impatient": "unwilling to wait",
+        "suspicious": "inclined to distrust",
+        "reckless": "careless about danger",
+        "anxious": "worried about what may happen"
+      }
+    ]
+  },
+  {
+    "id": "cache.noun",
+    "lemma": "cache",
+    "pos": "noun",
+    "cue": "of supplies",
+    "gloss": "A hidden store of supplies or valuables.",
+    "example": "Behind a loose brick we found a cache of coins.",
+    "synonyms": ["stash", "stockpile"],
+    "distractors": [
+      {
+        "container": "something that holds objects",
+        "treasure": "something precious",
+        "discovery": "something found",
+        "locker": "a small storage cabinet"
+      },
+      {
+        "shelter": "a place of protection",
+        "collection": "a group gathered together",
+        "shipment": "goods being sent somewhere",
+        "vault": "a secure room"
+      }
+    ]
+  },
+  {
+    "id": "chronic.adjective",
+    "lemma": "chronic",
+    "pos": "adjective",
+    "cue": "a condition",
+    "gloss": "Lasting a long time or repeatedly returning.",
+    "example": "A chronic cough kept Ben awake for months.",
+    "synonyms": ["persistent", "long-term"],
+    "distractors": [
+      {
+        "severe": "very intense",
+        "contagious": "able to spread between people",
+        "serious": "important or dangerous",
+        "painful": "causing discomfort"
+      },
+      {
+        "sudden": "happening without warning",
+        "common": "found frequently in a population",
+        "harmful": "causing damage",
+        "predictable": "easy to see coming"
+      }
+    ]
+  },
+  {
+    "id": "clarify.verb",
+    "lemma": "clarify",
+    "pos": "verb",
+    "cue": "an idea",
+    "gloss": "To make something easier to understand.",
+    "example": "Could you clarify the rules with a short example?",
+    "synonyms": ["explain", "illuminate"],
+    "distractors": [
+      {
+        "repeat": "to say again",
+        "summarize": "to give only the main points",
+        "correct": "to fix a mistake",
+        "announce": "to make publicly known"
+      },
+      {
+        "question": "to express doubt",
+        "translate": "to change into another language",
+        "record": "to write down",
+        "confirm": "to check that something is true"
+      }
+    ]
+  },
+  {
+    "id": "console.verb",
+    "lemma": "console",
+    "pos": "verb",
+    "cue": "a friend",
+    "gloss": "To help someone feel better after a loss.",
+    "example": "I sat beside Jo to console her after the final match.",
+    "synonyms": ["comfort", "soothe"],
+    "distractors": [
+      {
+        "advise": "to suggest a course of action",
+        "congratulate": "to express pleasure at success",
+        "forgive": "to stop blaming",
+        "protect": "to keep safe from harm"
+      },
+      {
+        "praise": "to express admiration",
+        "persuade": "to change someone’s mind",
+        "assist": "to help with a task",
+        "entertain": "to provide enjoyment"
+      }
+    ]
+  },
+  {
+    "id": "contrite.adjective",
+    "lemma": "contrite",
+    "pos": "adjective",
+    "gloss": "Truly sorry for something you did wrong.",
+    "example": "The contrite student apologized and replaced the torn book.",
+    "synonyms": ["remorseful", "repentant"],
+    "distractors": [
+      {
+        "anxious": "worried about the future",
+        "timid": "lacking courage",
+        "embarrassed": "self-conscious about a mistake",
+        "polite": "showing good manners"
+      },
+      {
+        "gloomy": "sad and without hope",
+        "modest": "not boastful",
+        "hesitant": "slow to act because of doubt",
+        "tearful": "close to crying"
+      }
+    ]
+  },
+  {
+    "id": "crude.adjective",
+    "lemma": "crude",
+    "pos": "adjective",
+    "cue": "a tool",
+    "gloss": "Made roughly, without skill or fine detail.",
+    "example": "We built a crude raft from branches and twine.",
+    "synonyms": ["rough", "primitive"],
+    "distractors": [
+      {
+        "sturdy": "strong enough to hold up",
+        "tiny": "very small",
+        "fragile": "easily broken",
+        "useful": "serving a purpose"
+      },
+      {
+        "temporary": "meant to last a short time",
+        "cheap": "low in cost",
+        "plain": "without decoration",
+        "unusual": "out of the ordinary"
+      }
+    ]
+  },
+  {
+    "id": "deception.noun",
+    "lemma": "deception",
+    "pos": "noun",
+    "gloss": "An act meant to make someone believe what is false.",
+    "example": "The fake signature was part of an elaborate deception.",
+    "synonyms": ["trickery", "deceit"],
+    "distractors": [
+      {
+        "confusion": "a lack of understanding",
+        "secrecy": "keeping information private",
+        "mistake": "an unintentional error",
+        "suspicion": "a feeling that something is wrong"
+      },
+      {
+        "surprise": "an unexpected event",
+        "rumor": "an unverified story",
+        "disbelief": "refusal to accept something",
+        "evasion": "avoiding a direct answer"
+      }
+    ]
+  },
+  {
+    "id": "demolition.noun",
+    "lemma": "demolition",
+    "pos": "noun",
+    "gloss": "The act of tearing down a structure.",
+    "example": "The demolition of the old stadium took a week.",
+    "synonyms": ["destruction", "wrecking"],
+    "distractors": [
+      {
+        "renovation": "repairing and improving",
+        "construction": "building something",
+        "inspection": "a careful examination",
+        "evacuation": "moving people to safety"
+      },
+      {
+        "excavation": "digging out earth",
+        "abandonment": "leaving a place behind",
+        "removal": "moving something away, possibly intact",
+        "decay": "gradual breakdown over time"
+      }
+    ]
+  },
+  {
+    "id": "descendant.noun",
+    "lemma": "descendant",
+    "pos": "noun",
+    "gloss": "A person from a later generation of a family.",
+    "example": "Every descendant of the founder was invited to the reunion.",
+    "synonyms": ["offspring", "progeny"],
+    "distractors": [
+      {
+        "ancestor": "a relative from an earlier generation",
+        "sibling": "a brother or sister",
+        "guardian": "someone responsible for another",
+        "cousin": "a relative on a side branch"
+      },
+      {
+        "successor": "one who takes over a role",
+        "neighbor": "someone who lives nearby",
+        "founder": "one who starts something",
+        "relative": "any family member, including older generations"
+      }
+    ]
+  },
+  {
+    "id": "devious.adjective",
+    "lemma": "devious",
+    "pos": "adjective",
+    "cue": "a plan",
+    "gloss": "Using sneaky or dishonest methods to get a result.",
+    "example": "The rival’s devious plan was to hide our map behind a bench.",
+    "synonyms": ["sneaky", "crafty"],
+    "distractors": [
+      {
+        "inventive": "good at creating new things",
+        "curious": "eager to learn",
+        "reckless": "careless about risks",
+        "ambitious": "eager to achieve"
+      },
+      {
+        "cautious": "careful about danger",
+        "stubborn": "unwilling to yield",
+        "greedy": "wanting more than a fair share",
+        "bold": "willing to take risks"
+      }
+    ]
+  },
+  {
+    "id": "devout.adjective",
+    "lemma": "devout",
+    "pos": "adjective",
+    "gloss": "Deeply committed to a religion.",
+    "example": "Her devout grandfather prayed before every meal.",
+    "synonyms": ["pious", "religious"],
+    "distractors": [
+      {
+        "generous": "willing to share",
+        "humble": "not proud",
+        "honest": "truthful in words and actions",
+        "patient": "able to wait calmly"
+      },
+      {
+        "loyal": "faithful to a person or cause",
+        "solemn": "formal and serious",
+        "obedient": "following rules or orders",
+        "hopeful": "expecting good things"
+      }
+    ]
+  },
+  {
+    "id": "discern.verb",
+    "lemma": "discern",
+    "pos": "verb",
+    "gloss": "To notice or recognize something hard to make out.",
+    "example": "Through the mist I could barely discern the lighthouse.",
+    "synonyms": ["detect", "distinguish"],
+    "distractors": [
+      {
+        "imagine": "to picture in your mind",
+        "predict": "to say what will happen",
+        "seek": "to look for",
+        "inspect": "to examine closely"
+      },
+      {
+        "describe": "to put into words",
+        "remember": "to bring back to mind",
+        "follow": "to move behind",
+        "estimate": "to make an approximate judgment"
+      }
+    ]
+  },
+  {
+    "id": "dilute.verb",
+    "lemma": "dilute",
+    "pos": "verb",
+    "cue": "a liquid",
+    "gloss": "To make a liquid weaker by mixing in more liquid.",
+    "example": "Please dilute the juice with a little water.",
+    "synonyms": ["weaken", "thin"],
+    "distractors": [
+      {
+        "pour": "to let a liquid flow",
+        "filter": "to remove particles",
+        "measure": "to find the quantity",
+        "flavor": "to add a taste"
+      },
+      {
+        "chill": "to make cold",
+        "stir": "to move around with a spoon",
+        "strain": "to separate solids from liquid",
+        "dissolve": "to make a solid blend into liquid"
+      }
+    ]
+  },
+  {
+    "id": "docile.adjective",
+    "lemma": "docile",
+    "pos": "adjective",
+    "gloss": "Easy to guide or teach and willing to obey.",
+    "example": "Even a beginner could ride the docile pony.",
+    "synonyms": ["obedient", "compliant"],
+    "distractors": [
+      {
+        "playful": "fond of games",
+        "shy": "nervous around strangers",
+        "alert": "quick to notice changes",
+        "curious": "eager to explore"
+      },
+      {
+        "friendly": "kind to others",
+        "lazy": "unwilling to work",
+        "timid": "easily frightened",
+        "patient": "able to wait calmly"
+      }
+    ]
+  },
+  {
+    "id": "endorse.verb",
+    "lemma": "endorse",
+    "pos": "verb",
+    "cue": "a proposal",
+    "gloss": "To say publicly that you support something.",
+    "example": "Several teachers will endorse the plan at the meeting.",
+    "synonyms": ["support", "back"],
+    "distractors": [
+      {
+        "announce": "to tell the public",
+        "discuss": "to talk over",
+        "design": "to create a plan",
+        "consider": "to think about"
+      },
+      {
+        "examine": "to study carefully",
+        "explain": "to make clear",
+        "revise": "to make changes to",
+        "propose": "to put forward for consideration"
+      }
+    ]
+  },
+  {
+    "id": "epoch.noun",
+    "lemma": "epoch",
+    "pos": "noun",
+    "gloss": "A notable period in history.",
+    "example": "The first space flight opened a new epoch of exploration.",
+    "synonyms": ["era", "age"],
+    "distractors": [
+      {
+        "event": "one occurrence",
+        "deadline": "a time limit",
+        "anniversary": "a date marking a past event",
+        "discovery": "something found for the first time"
+      },
+      {
+        "calendar": "a system for tracking days",
+        "milestone": "one important point in development",
+        "history": "a record of the past",
+        "century": "a fixed span of one hundred years"
+      }
+    ]
+  },
+  {
+    "id": "equilibrium.noun",
+    "lemma": "equilibrium",
+    "pos": "noun",
+    "gloss": "A state in which opposing forces balance.",
+    "example": "The scale reached equilibrium when I added one more bead.",
+    "synonyms": ["balance", "stability"],
+    "distractors": [
+      {
+        "motion": "movement or a change of position",
+        "pressure": "force applied to a surface",
+        "order": "a particular arrangement",
+        "weight": "the pull of gravity"
+      },
+      {
+        "tension": "a pulling force",
+        "speed": "the rate of motion",
+        "rhythm": "a repeated pattern",
+        "direction": "the way something points"
+      }
+    ]
+  },
+  {
+    "id": "evade.verb",
+    "lemma": "evade",
+    "pos": "verb",
+    "gloss": "To get away from something by skill or trickery.",
+    "example": "The fox doubled back to evade the hounds.",
+    "synonyms": ["avoid", "dodge"],
+    "distractors": [
+      {
+        "challenge": "to invite to compete",
+        "confuse": "to puzzle someone",
+        "resist": "to push back against",
+        "pursue": "to chase after"
+      },
+      {
+        "mislead": "to give a wrong impression",
+        "delay": "to make something happen later",
+        "surprise": "to catch off guard",
+        "deceive": "to make someone believe a lie"
+      }
+    ]
+  },
+  {
+    "id": "exemplify.verb",
+    "lemma": "exemplify",
+    "pos": "verb",
+    "cue": "a quality",
+    "gloss": "To serve as a clear example of something.",
+    "example": "These hand-drawn maps exemplify the artist’s patience.",
+    "synonyms": ["illustrate", "demonstrate"],
+    "distractors": [
+      {
+        "explain": "to make clear with words",
+        "describe": "to tell what something is like",
+        "imitate": "to copy a model",
+        "inspire": "to spark an idea"
+      },
+      {
+        "praise": "to express admiration",
+        "define": "to give the meaning",
+        "compare": "to look for similarities",
+        "create": "to bring into existence"
+      }
+    ]
+  },
+  {
+    "id": "expenditure.noun",
+    "lemma": "expenditure",
+    "pos": "noun",
+    "gloss": "Money paid out for something.",
+    "example": "The new roof was our biggest expenditure this year.",
+    "synonyms": ["expense", "outlay"],
+    "distractors": [
+      {
+        "budget": "a plan for spending",
+        "income": "money received",
+        "price": "the amount asked for an item",
+        "loan": "money borrowed"
+      },
+      {
+        "debt": "money still owed",
+        "profit": "money left after costs",
+        "discount": "a reduction in price",
+        "receipt": "proof of a payment"
+      }
+    ]
+  },
+  {
+    "id": "extravagant.adjective",
+    "lemma": "extravagant",
+    "pos": "adjective",
+    "cue": "spending",
+    "gloss": "Spending much more than is reasonable.",
+    "example": "Their extravagant host rented an entire castle for lunch.",
+    "synonyms": ["wasteful", "lavish"],
+    "distractors": [
+      {
+        "wealthy": "having plenty of money",
+        "generous": "willing to give",
+        "fashionable": "following current styles",
+        "carefree": "free from worry"
+      },
+      {
+        "impressive": "causing admiration",
+        "unusual": "out of the ordinary",
+        "cheerful": "happy in manner",
+        "successful": "achieving a goal"
+      }
+    ]
+  },
+  {
+    "id": "facilitate.verb",
+    "lemma": "facilitate",
+    "pos": "verb",
+    "gloss": "To make a task easier to do.",
+    "example": "Clear signs facilitate travel through the busy station.",
+    "synonyms": ["ease", "aid"],
+    "distractors": [
+      {
+        "begin": "to start a task",
+        "supervise": "to watch over a task",
+        "plan": "to decide steps in advance",
+        "complete": "to finish something"
+      },
+      {
+        "direct": "to be in charge of",
+        "require": "to make necessary",
+        "allow": "to give permission",
+        "explain": "to make understandable"
+      }
+    ]
+  },
+  {
+    "id": "fastidious.adjective",
+    "lemma": "fastidious",
+    "pos": "adjective",
+    "gloss": "Very particular about small details.",
+    "example": "The fastidious editor spotted one crooked letter on the page.",
+    "synonyms": ["meticulous", "fussy"],
+    "distractors": [
+      {
+        "speedy": "quick to act",
+        "creative": "good at inventing things",
+        "decisive": "able to choose quickly",
+        "strict": "firm about enforcing rules"
+      },
+      {
+        "eager": "keen to begin",
+        "organized": "good at arranging things",
+        "anxious": "worried about what might happen",
+        "stubborn": "unwilling to change"
+      }
+    ]
+  },
+  {
+    "id": "fortify.verb",
+    "lemma": "fortify",
+    "pos": "verb",
+    "cue": "a defense",
+    "gloss": "To make something stronger against attack.",
+    "example": "Workers used thick logs to fortify the gate.",
+    "synonyms": ["strengthen", "reinforce"],
+    "distractors": [
+      {
+        "surround": "to form a ring around",
+        "guard": "to keep watch over",
+        "conceal": "to hide from view",
+        "repair": "to fix damage"
+      },
+      {
+        "occupy": "to take control of a place",
+        "inspect": "to examine carefully",
+        "expand": "to make larger",
+        "construct": "to build something"
+      }
+    ]
+  },
+  {
+    "id": "foster.verb",
+    "lemma": "foster",
+    "pos": "verb",
+    "cue": "a skill",
+    "gloss": "To help something grow or develop.",
+    "example": "Shared projects foster trust among classmates.",
+    "synonyms": ["encourage", "nurture"],
+    "distractors": [
+      {
+        "notice": "to become aware of",
+        "predict": "to tell what may happen",
+        "request": "to ask for",
+        "measure": "to find the amount"
+      },
+      {
+        "control": "to direct what happens",
+        "observe": "to watch closely",
+        "require": "to demand something",
+        "admire": "to regard with respect"
+      }
+    ]
+  },
+  {
+    "id": "gesture.noun",
+    "lemma": "gesture",
+    "pos": "noun",
+    "cue": "with a hand",
+    "gloss": "A movement that expresses an idea or feeling.",
+    "example": "With a quick gesture, the coach waved us forward.",
+    "synonyms": ["signal", "motion"],
+    "distractors": [
+      {
+        "habit": "a repeated behavior",
+        "voice": "the sound made in speaking",
+        "posture": "the way you hold your body",
+        "message": "the information being sent"
+      },
+      {
+        "glance": "a quick look",
+        "request": "something asked for",
+        "command": "an instruction to obey",
+        "speech": "words spoken to an audience"
+      }
+    ]
+  },
+  {
+    "id": "hinder.verb",
+    "lemma": "hinder",
+    "pos": "verb",
+    "gloss": "To make progress harder or slower.",
+    "example": "Fallen trees hinder rescue efforts after the storm.",
+    "synonyms": ["impede", "hamper"],
+    "distractors": [
+      {
+        "interrupt": "to break in briefly",
+        "change": "to make different",
+        "test": "to check ability",
+        "monitor": "to keep track of"
+      },
+      {
+        "control": "to direct or manage",
+        "discourage": "to reduce enthusiasm",
+        "cancel": "to call off completely",
+        "redirect": "to send another way"
+      }
+    ]
+  },
+  {
+    "id": "hoard.verb",
+    "lemma": "hoard",
+    "pos": "verb",
+    "cue": "supplies",
+    "gloss": "To gather and keep a supply, often more than needed.",
+    "example": "Squirrels hoard nuts in hidden holes before winter.",
+    "synonyms": ["stockpile", "store"],
+    "distractors": [
+      {
+        "seek": "to look for",
+        "count": "to find the number",
+        "earn": "to receive for work",
+        "carry": "to move from one place to another"
+      },
+      {
+        "borrow": "to take with plans to return",
+        "purchase": "to buy something",
+        "protect": "to keep safe",
+        "sort": "to arrange by type"
+      }
+    ]
+  },
+  {
+    "id": "ignorant.adjective",
+    "lemma": "ignorant",
+    "pos": "adjective",
+    "gloss": "Lacking knowledge about a subject.",
+    "example": "I was ignorant of the rule until the referee explained it.",
+    "synonyms": ["unaware", "uninformed"],
+    "distractors": [
+      {
+        "careless": "not paying attention",
+        "confused": "unable to make sense of something",
+        "forgetful": "likely to forget",
+        "foolish": "showing poor judgment"
+      },
+      {
+        "unskilled": "lacking practical ability",
+        "mistaken": "holding an incorrect belief",
+        "indifferent": "not caring either way",
+        "uncertain": "not completely sure"
+      }
+    ]
+  },
+  {
+    "id": "immune.adjective",
+    "lemma": "immune",
+    "pos": "adjective",
+    "cue": "to a disease",
+    "gloss": "Protected against a particular disease.",
+    "example": "After vaccination, many students were immune to measles.",
+    "synonyms": ["resistant", "protected"],
+    "distractors": [
+      {
+        "healthy": "currently well",
+        "strong": "having physical power",
+        "recovered": "well again after illness",
+        "careful": "acting to avoid danger"
+      },
+      {
+        "active": "often moving around",
+        "isolated": "kept apart from others",
+        "healed": "restored after injury",
+        "fit": "in good physical shape"
+      }
+    ]
+  },
+  {
+    "id": "impeccable.adjective",
+    "lemma": "impeccable",
+    "pos": "adjective",
+    "gloss": "Without a single flaw or mistake.",
+    "example": "With impeccable timing, the dancers landed on the final beat.",
+    "synonyms": ["flawless", "perfect"],
+    "distractors": [
+      {
+        "impressive": "earning admiration",
+        "elegant": "graceful and stylish",
+        "formal": "following accepted rules",
+        "unusual": "out of the ordinary"
+      },
+      {
+        "detailed": "including many small points",
+        "graceful": "moving smoothly",
+        "deliberate": "done on purpose",
+        "reliable": "able to be counted on"
+      }
+    ]
+  },
+  {
+    "id": "impostor.noun",
+    "lemma": "impostor",
+    "pos": "noun",
+    "gloss": "Someone who pretends to be someone else.",
+    "example": "The impostor wore a fake badge to enter the lab.",
+    "synonyms": ["fraud", "pretender"],
+    "distractors": [
+      {
+        "suspect": "a person thought to have done wrong",
+        "intruder": "one who enters without permission",
+        "stranger": "someone not known",
+        "thief": "one who steals"
+      },
+      {
+        "witness": "one who saw an event",
+        "actor": "one who performs a role openly",
+        "rival": "a competitor",
+        "spy": "one who secretly gathers information"
+      }
+    ]
+  },
+  {
+    "id": "impromptu.adjective",
+    "lemma": "impromptu",
+    "pos": "adjective",
+    "gloss": "Done without advance planning or rehearsal.",
+    "example": "We gave an impromptu concert while waiting for the bus.",
+    "synonyms": ["spontaneous", "unplanned"],
+    "distractors": [
+      {
+        "brief": "short in time",
+        "informal": "relaxed in style",
+        "exciting": "causing enthusiasm",
+        "creative": "showing imagination"
+      },
+      {
+        "hurried": "done in a rush",
+        "public": "open for everyone to see",
+        "original": "new or inventive",
+        "casual": "relaxed in manner"
+      }
+    ]
+  },
+  {
+    "id": "incessant.adjective",
+    "lemma": "incessant",
+    "pos": "adjective",
+    "gloss": "Continuing without a break.",
+    "example": "The incessant tapping of the branch kept me awake.",
+    "synonyms": ["constant", "unending"],
+    "distractors": [
+      {
+        "loud": "high in volume",
+        "frequent": "happening often, with possible gaps",
+        "annoying": "causing irritation",
+        "faint": "hard to hear"
+      },
+      {
+        "repeated": "happening more than once",
+        "shrill": "high and sharp in sound",
+        "rapid": "happening quickly",
+        "uneven": "changing in strength or pace"
+      }
+    ]
+  },
+  {
+    "id": "incite.verb",
+    "lemma": "incite",
+    "pos": "verb",
+    "cue": "a revolt",
+    "gloss": "To stir people up and urge them to act.",
+    "example": "The speaker tried to incite a rebellion against the king.",
+    "synonyms": ["provoke", "spark"],
+    "distractors": [
+      {
+        "join": "to take part in",
+        "predict": "to say what will happen",
+        "organize": "to arrange the details",
+        "support": "to back a cause"
+      },
+      {
+        "lead": "to be in charge of",
+        "allow": "to give permission",
+        "observe": "to watch closely",
+        "demand": "to insist on something"
+      }
+    ]
+  },
+  {
+    "id": "incumbent.noun",
+    "lemma": "incumbent",
+    "pos": "noun",
+    "cue": "in an election",
+    "gloss": "The person who currently holds an office.",
+    "example": "The incumbent faced two challengers in the mayoral election.",
+    "synonyms": ["officeholder", "current official"],
+    "distractors": [
+      {
+        "candidate": "a person seeking election",
+        "voter": "someone who casts a ballot",
+        "successor": "one who takes over next",
+        "adviser": "one who gives guidance"
+      },
+      {
+        "past leader": "someone who used to lead",
+        "new challenger": "someone trying to win the position",
+        "campaign manager": "someone directing an election effort",
+        "party member": "someone belonging to a political group"
+      }
+    ]
+  },
+  {
+    "id": "indifferent.adjective",
+    "lemma": "indifferent",
+    "pos": "adjective",
+    "gloss": "Not caring much one way or the other.",
+    "example": "I was indifferent to the score and just enjoyed the game.",
+    "synonyms": ["unconcerned", "apathetic"],
+    "distractors": [
+      {
+        "uncertain": "not sure what is true",
+        "silent": "not speaking",
+        "patient": "able to wait",
+        "fair": "treating people equally"
+      },
+      {
+        "confused": "unable to understand",
+        "disappointed": "sad about an outcome",
+        "suspicious": "inclined to distrust",
+        "hesitant": "slow to decide"
+      }
+    ]
+  },
+  {
+    "id": "inconspicuous.adjective",
+    "lemma": "inconspicuous",
+    "pos": "adjective",
+    "gloss": "Not likely to attract attention.",
+    "example": "In a plain gray coat, the detective looked inconspicuous in the crowd.",
+    "synonyms": ["unnoticeable", "unobtrusive"],
+    "distractors": [
+      {
+        "unfamiliar": "not known from experience",
+        "distant": "far away",
+        "ordinary": "typical rather than special",
+        "blurry": "lacking a clear outline"
+      },
+      {
+        "mysterious": "hard to explain",
+        "secret": "deliberately kept from others",
+        "unimportant": "of little value",
+        "motionless": "not moving"
+      }
+    ]
+  },
+  {
+    "id": "jeopardy.noun",
+    "lemma": "jeopardy",
+    "pos": "noun",
+    "gloss": "A situation in which something could be lost or harmed.",
+    "example": "A late storm put the outdoor concert in jeopardy.",
+    "synonyms": ["danger", "peril"],
+    "distractors": [
+      {
+        "doubt": "uncertainty about something",
+        "conflict": "a serious disagreement",
+        "panic": "sudden overwhelming fear",
+        "suspense": "uncertainty about what will happen"
+      },
+      {
+        "fear": "a feeling about possible harm",
+        "urgency": "a need for quick action",
+        "damage": "harm already done",
+        "delay": "a wait beyond the expected time"
+      }
+    ]
+  },
+  {
+    "id": "lavish.adjective",
+    "lemma": "lavish",
+    "pos": "adjective",
+    "cue": "a celebration",
+    "gloss": "Very rich, fancy or generous in amount.",
+    "example": "The banquet ended with a lavish tower of cakes and flowers.",
+    "synonyms": ["extravagant", "luxurious"],
+    "distractors": [
+      {
+        "colorful": "full of bright colors",
+        "graceful": "smooth and elegant",
+        "festive": "cheerful and celebratory",
+        "rare": "not often found"
+      },
+      {
+        "formal": "following established customs",
+        "fashionable": "in the current style",
+        "polished": "finished with care",
+        "popular": "liked by many"
+      }
+    ]
+  },
+  {
+    "id": "lull.noun",
+    "lemma": "lull",
+    "pos": "noun",
+    "cue": "in the action",
+    "gloss": "A short pause in activity or noise.",
+    "example": "During a lull in the rain, we ran to the car.",
+    "synonyms": ["pause", "break"],
+    "distractors": [
+      {
+        "whisper": "a very quiet voice",
+        "echo": "a sound reflected back",
+        "ending": "a final stop",
+        "change": "a shift to something different"
+      },
+      {
+        "rhythm": "a repeated pattern",
+        "silence": "a complete lack of sound",
+        "surge": "a sudden rise",
+        "signal": "a sign that carries a message"
+      }
+    ]
+  },
+  {
+    "id": "mediocre.adjective",
+    "lemma": "mediocre",
+    "pos": "adjective",
+    "gloss": "Only average in quality, not very good.",
+    "example": "Even the chef admitted that the soup was mediocre.",
+    "synonyms": ["ordinary", "second-rate"],
+    "distractors": [
+      {
+        "familiar": "known from experience",
+        "simple": "not complicated",
+        "unusual": "different from most",
+        "incomplete": "not yet finished"
+      },
+      {
+        "unpopular": "disliked by many",
+        "cheap": "low in price",
+        "outdated": "no longer current",
+        "uneven": "inconsistent in quality"
+      }
+    ]
+  },
+  {
+    "id": "mute.adjective",
+    "lemma": "mute",
+    "pos": "adjective",
+    "cue": "a person",
+    "gloss": "Not speaking or making any sound.",
+    "example": "I stood mute with surprise as my name was called.",
+    "synonyms": ["silent", "speechless"],
+    "distractors": [
+      {
+        "shy": "nervous around others",
+        "startled": "suddenly surprised",
+        "still": "not moving",
+        "calm": "not upset"
+      },
+      {
+        "hoarse": "having a rough voice",
+        "lonely": "sad from being alone",
+        "hesitant": "slow to act",
+        "thoughtful": "deep in thought"
+      }
+    ]
+  },
+  {
+    "id": "mythic.adjective",
+    "lemma": "mythic",
+    "pos": "adjective",
+    "gloss": "Belonging to or resembling an ancient legend.",
+    "example": "A mythic bird rose from the ashes in the old tale.",
+    "synonyms": ["legendary", "fabled"],
+    "distractors": [
+      {
+        "historic": "important in history",
+        "ancient": "very old",
+        "heroic": "showing great courage",
+        "mysterious": "difficult to explain"
+      },
+      {
+        "magical": "using supernatural powers",
+        "powerful": "having great strength",
+        "sacred": "treated as holy",
+        "royal": "connected to a king or queen"
+      }
+    ]
+  },
+  {
+    "id": "neglect.verb",
+    "lemma": "neglect",
+    "pos": "verb",
+    "cue": "a duty",
+    "gloss": "To fail to give something needed care or attention.",
+    "example": "If we neglect the garden, weeds will take over.",
+    "synonyms": ["ignore", "disregard"],
+    "distractors": [
+      {
+        "damage": "to cause harm",
+        "lose": "to be unable to find",
+        "delay": "to put off until later",
+        "postpone": "to put off until later"
+      },
+      {
+        "misjudge": "to form a wrong opinion of",
+        "criticize": "to point out faults",
+        "refuse": "to say no to",
+        "assign": "to give someone a task"
+      }
+    ]
+  },
+  {
+    "id": "novice.noun",
+    "lemma": "novice",
+    "pos": "noun",
+    "gloss": "A person who is just starting to learn a skill.",
+    "example": "As a chess novice, I still mix up the pieces.",
+    "synonyms": ["beginner", "newcomer"],
+    "distractors": [
+      {
+        "student": "anyone who is studying",
+        "rival": "a competitor",
+        "volunteer": "one who offers to help",
+        "member": "one who belongs to a group"
+      },
+      {
+        "amateur": "one who does something without professional pay",
+        "visitor": "one who comes for a short stay",
+        "assistant": "one who helps another",
+        "observer": "one who watches"
+      }
+    ]
+  },
+  {
+    "id": "nuance.noun",
+    "lemma": "nuance",
+    "pos": "noun",
+    "cue": "of meaning",
+    "gloss": "A small but meaningful difference.",
+    "example": "The actor captured every nuance of the character’s accent.",
+    "synonyms": ["subtlety", "shade"],
+    "distractors": [
+      {
+        "contrast": "a noticeable difference",
+        "mistake": "something done incorrectly",
+        "pattern": "a repeated arrangement",
+        "feature": "a particular characteristic"
+      },
+      {
+        "outline": "the main shape or points",
+        "emphasis": "special importance given to something",
+        "example": "a case that illustrates an idea",
+        "symbol": "a sign representing something else"
+      }
+    ]
+  },
+  {
+    "id": "obedient.adjective",
+    "lemma": "obedient",
+    "pos": "adjective",
+    "gloss": "Willing to follow instructions or rules.",
+    "example": "Our obedient dog waited until we gave the signal.",
+    "synonyms": ["compliant", "dutiful"],
+    "distractors": [
+      {
+        "loyal": "faithful to someone",
+        "helpful": "ready to assist",
+        "polite": "showing good manners",
+        "quiet": "making little noise"
+      },
+      {
+        "eager": "excited to begin",
+        "gentle": "kind and mild",
+        "careful": "paying close attention",
+        "honest": "truthful and fair"
+      }
+    ]
+  },
+  {
+    "id": "obscure.adjective",
+    "lemma": "obscure",
+    "pos": "adjective",
+    "cue": "a writer",
+    "gloss": "Not known to many people.",
+    "example": "A local bookstore introduced me to an obscure writer whose books are hard to find.",
+    "synonyms": ["little-known", "unfamiliar"],
+    "distractors": [
+      {
+        "old-fashioned": "no longer in style",
+        "short-lived": "lasting only a little while",
+        "well-read": "familiar with many books",
+        "self-taught": "educated without a teacher"
+      },
+      {
+        "complicated": "made of many parts",
+        "unusual": "different from the ordinary",
+        "distant": "far away",
+        "inexperienced": "new to a skill"
+      }
+    ]
+  },
+  {
+    "id": "obstruction.noun",
+    "lemma": "obstruction",
+    "pos": "noun",
+    "gloss": "Something that blocks a path or gets in the way.",
+    "example": "A fallen tree was the only obstruction on the trail.",
+    "synonyms": ["barrier", "obstacle"],
+    "distractors": [
+      {
+        "detour": "a route around a problem",
+        "warning": "a notice of possible danger",
+        "boundary": "a line marking an edge",
+        "delay": "a wait or loss of time"
+      },
+      {
+        "hazard": "a source of danger",
+        "shortcut": "a quicker route",
+        "intersection": "a place where paths meet",
+        "gap": "an opening between things"
+      }
+    ],
+    "cue": "on a path"
+  },
+  {
+    "id": "peace.noun",
+    "lemma": "peace",
+    "pos": "noun",
+    "cue": "a quiet setting",
+    "gloss": "A state of calm without disturbance.",
+    "example": "We enjoyed the peace of the empty beach at dawn.",
+    "synonyms": ["calm", "tranquility"],
+    "distractors": [
+      {
+        "safety": "freedom from danger",
+        "comfort": "a feeling of ease",
+        "privacy": "freedom from being watched",
+        "relief": "ease after worry ends"
+      },
+      {
+        "silence": "absence of sound",
+        "solitude": "being alone",
+        "patience": "the ability to wait",
+        "happiness": "a feeling of joy"
+      }
+    ]
+  },
+  {
+    "id": "persist.verb",
+    "lemma": "persist",
+    "pos": "verb",
+    "gloss": "To keep going despite difficulty.",
+    "example": "If you persist with the puzzle, you may find the hidden pattern.",
+    "synonyms": ["persevere", "continue"],
+    "distractors": [
+      {
+        "attempt": "to try something",
+        "insist": "to demand firmly",
+        "compete": "to try to win",
+        "improve": "to get better"
+      },
+      {
+        "repeat": "to do again",
+        "focus": "to direct attention",
+        "struggle": "to have difficulty",
+        "finish": "to reach the end"
+      }
+    ]
+  },
+  {
+    "id": "plausible.adjective",
+    "lemma": "plausible",
+    "pos": "adjective",
+    "gloss": "Seeming reasonable enough to be true.",
+    "example": "A loose wire seemed like a plausible cause of the blackout.",
+    "synonyms": ["believable", "credible"],
+    "distractors": [
+      {
+        "certain": "known without a doubt",
+        "detailed": "full of small facts",
+        "clever": "showing quick thinking",
+        "simple": "easy to understand"
+      },
+      {
+        "proven": "shown to be true",
+        "popular": "liked by many",
+        "familiar": "known from experience",
+        "interesting": "holding your attention"
+      }
+    ]
+  },
+  {
+    "id": "plunder.verb",
+    "lemma": "plunder",
+    "pos": "verb",
+    "gloss": "To steal goods by force, especially during an attack.",
+    "example": "Pirates sailed into the harbor to plunder the merchant ships.",
+    "synonyms": ["loot", "ransack"],
+    "distractors": [
+      {
+        "invade": "to enter by force",
+        "capture": "to take control of",
+        "strike": "to hit or attack",
+        "destroy": "to ruin completely"
+      },
+      {
+        "surround": "to close in from every side",
+        "explore": "to investigate a place",
+        "conquer": "to win control by force",
+        "search": "to look through something"
+      }
+    ]
+  },
+  {
+    "id": "profound.adjective",
+    "lemma": "profound",
+    "pos": "adjective",
+    "cue": "a thought",
+    "gloss": "Showing very deep thought or understanding.",
+    "example": "Her profound question made the whole class rethink fairness.",
+    "synonyms": ["deep", "insightful"],
+    "distractors": [
+      {
+        "difficult": "hard to understand",
+        "serious": "not playful",
+        "unusual": "different from what is common",
+        "complex": "made of many connected parts"
+      },
+      {
+        "eloquent": "expressed beautifully",
+        "accurate": "correct in detail",
+        "scholarly": "related to academic study",
+        "surprising": "unexpected or startling"
+      }
+    ]
+  },
+  {
+    "id": "prophet.noun",
+    "lemma": "prophet",
+    "pos": "noun",
+    "cue": "in an old tale",
+    "gloss": "A person believed to see or foretell the future.",
+    "example": "The king asked a prophet what the coming year would bring.",
+    "synonyms": ["seer", "foreteller"],
+    "distractors": [
+      {
+        "historian": "one who studies the past",
+        "priest": "a religious leader",
+        "scholar": "one who studies a subject deeply",
+        "ruler": "one who governs"
+      },
+      {
+        "messenger": "one who delivers news",
+        "adviser": "one who offers guidance",
+        "witness": "one who saw an event",
+        "author": "one who writes a work"
+      }
+    ]
+  },
+  {
+    "id": "provoke.verb",
+    "lemma": "provoke",
+    "pos": "verb",
+    "cue": "a response",
+    "gloss": "To cause a reaction, often a strong one.",
+    "example": "The surprise ending may provoke a lively debate.",
+    "synonyms": ["trigger", "spark"],
+    "distractors": [
+      {
+        "predict": "to say what will happen",
+        "observe": "to watch closely",
+        "join": "to take part in",
+        "allow": "to give permission"
+      },
+      {
+        "describe": "to give an account of",
+        "continue": "to keep going",
+        "lead": "to guide an activity",
+        "expect": "to think something will happen"
+      }
+    ]
+  },
+  {
+    "id": "rebuke.verb",
+    "lemma": "rebuke",
+    "pos": "verb",
+    "gloss": "To speak sharply to someone for doing wrong.",
+    "example": "The coach had to rebuke the players for mocking the visitors.",
+    "synonyms": ["scold", "reprimand"],
+    "distractors": [
+      {
+        "warn": "to tell of danger or consequences",
+        "question": "to ask for information",
+        "punish": "to impose a penalty",
+        "blame": "to assign responsibility"
+      },
+      {
+        "advise": "to suggest what to do",
+        "mock": "to make fun of",
+        "interrupt": "to break into someone’s speech",
+        "reject": "to refuse to accept"
+      }
+    ]
+  },
+  {
+    "id": "reckless.adjective",
+    "lemma": "reckless",
+    "pos": "adjective",
+    "gloss": "Taking risks without enough care for the consequences.",
+    "example": "It was reckless to skate on ice that thin.",
+    "synonyms": ["rash", "careless"],
+    "distractors": [
+      {
+        "brave": "facing fear with courage",
+        "eager": "keen to start",
+        "restless": "unable to relax",
+        "clumsy": "awkward in movement"
+      },
+      {
+        "fearless": "without fear",
+        "swift": "happening quickly",
+        "stubborn": "unwilling to give in",
+        "curious": "eager to know"
+      }
+    ]
+  },
+  {
+    "id": "refine.verb",
+    "lemma": "refine",
+    "pos": "verb",
+    "cue": "a design",
+    "gloss": "To improve something by making small careful changes.",
+    "example": "I will refine my speech by cutting repeated phrases.",
+    "synonyms": ["improve", "polish"],
+    "distractors": [
+      {
+        "replace": "to put something else in place",
+        "practice": "to rehearse a skill",
+        "share": "to give others access",
+        "copy": "to make a duplicate"
+      },
+      {
+        "expand": "to make larger",
+        "explain": "to make understandable",
+        "study": "to examine closely",
+        "complete": "to finish something"
+      }
+    ]
+  },
+  {
+    "id": "reluctant.adjective",
+    "lemma": "reluctant",
+    "pos": "adjective",
+    "gloss": "Not willing or eager to do something.",
+    "example": "I was reluctant to lend my favorite pen after losing two.",
+    "synonyms": ["unwilling", "hesitant"],
+    "distractors": [
+      {
+        "unable": "lacking the ability",
+        "unsure": "not certain",
+        "impatient": "unwilling to wait",
+        "unprepared": "not ready"
+      },
+      {
+        "nervous": "feeling worried",
+        "stubborn": "refusing to change your mind",
+        "disappointed": "unhappy about a result",
+        "embarrassed": "feeling self-conscious"
+      }
+    ]
+  },
+  {
+    "id": "remedy.noun",
+    "lemma": "remedy",
+    "pos": "noun",
+    "gloss": "Something that fixes a problem or relieves an illness.",
+    "example": "A longer lunch break was a simple remedy for the long lines.",
+    "synonyms": ["solution", "cure"],
+    "distractors": [
+      {
+        "cause": "what makes a problem happen",
+        "clue": "a hint toward an answer",
+        "effect": "a result of something",
+        "plan": "intended steps to take"
+      },
+      {
+        "symptom": "a sign of a problem",
+        "diagnosis": "identification of a problem",
+        "prevention": "stopping a problem before it starts",
+        "recovery": "the process of returning to normal"
+      }
+    ]
+  },
+  {
+    "id": "resource.noun",
+    "lemma": "resource",
+    "pos": "noun",
+    "gloss": "Something useful you can draw on when needed.",
+    "example": "The library is a valuable resource for student researchers.",
+    "synonyms": ["asset", "aid"],
+    "distractors": [
+      {
+        "reward": "a prize for effort",
+        "goal": "a result to aim for",
+        "project": "a planned piece of work",
+        "method": "a way of doing something"
+      },
+      {
+        "request": "something asked for",
+        "cost": "what must be paid",
+        "task": "a piece of work",
+        "result": "what happens in the end"
+      }
+    ]
+  },
+  {
+    "id": "resonance.noun",
+    "lemma": "resonance",
+    "pos": "noun",
+    "cue": "of a voice",
+    "gloss": "A deep, full quality in a sound that seems to linger.",
+    "example": "The resonance of the cello filled the hall with a rich, warm sound.",
+    "synonyms": ["richness", "fullness"],
+    "distractors": [
+      {
+        "pitch": "how high or low a sound is",
+        "volume": "how loud a sound is",
+        "rhythm": "a pattern of beats",
+        "melody": "a sequence of musical notes"
+      },
+      {
+        "speed": "how fast something moves",
+        "harmony": "notes sounding well together",
+        "clarity": "how distinct a sound is",
+        "repetition": "the same sound made again"
+      }
+    ]
+  },
+  {
+    "id": "resolve.verb",
+    "lemma": "resolve",
+    "pos": "verb",
+    "cue": "a problem",
+    "gloss": "To find a solution to a problem or disagreement.",
+    "example": "We voted to resolve the dispute over the team name.",
+    "synonyms": ["settle", "solve"],
+    "distractors": [
+      {
+        "debate": "to argue different sides",
+        "explain": "to make clear",
+        "avoid": "to keep away from",
+        "notice": "to become aware of"
+      },
+      {
+        "identify": "to recognize what something is",
+        "investigate": "to look into a matter",
+        "describe": "to tell what something is like",
+        "discuss": "to talk something over"
+      }
+    ]
+  },
+  {
+    "id": "rigid.adjective",
+    "lemma": "rigid",
+    "pos": "adjective",
+    "cue": "a material",
+    "gloss": "Stiff and not easily bent.",
+    "example": "A rigid frame kept the kite from folding in the wind.",
+    "synonyms": ["stiff", "inflexible"],
+    "distractors": [
+      {
+        "heavy": "having a lot of weight",
+        "thick": "wide from side to side",
+        "rough": "uneven on the surface",
+        "strong": "able to withstand force"
+      },
+      {
+        "solid": "not hollow or liquid",
+        "durable": "able to last a long time",
+        "fragile": "easily broken",
+        "straight": "without curves"
+      }
+    ]
+  },
+  {
+    "id": "resilience.noun",
+    "lemma": "resilience",
+    "pos": "noun",
+    "gloss": "The ability to withstand difficulties and bounce back.",
+    "example": "By returning to the stage after a painful loss, Ana showed resilience.",
+    "synonyms": ["hardiness", "ability to bounce back"],
+    "distractors": [
+      {
+        "confidence": "belief in your own ability",
+        "ambition": "a strong desire to succeed",
+        "patience": "the ability to wait",
+        "curiosity": "a desire to learn"
+      },
+      {
+        "willingness to help": "readiness to assist someone",
+        "need to succeed": "a strong drive to achieve",
+        "power to persuade": "skill in changing minds",
+        "ability to predict": "skill in seeing what comes next"
+      }
+    ]
+  },
+  {
+    "id": "revitalize.verb",
+    "lemma": "revitalize",
+    "pos": "verb",
+    "gloss": "To give fresh energy or life to something.",
+    "example": "New gardens helped revitalize the empty town square.",
+    "synonyms": ["revive", "refresh"],
+    "distractors": [
+      {
+        "protect": "to keep safe",
+        "enlarge": "to make bigger",
+        "decorate": "to add attractive details",
+        "design": "to plan the form of something"
+      },
+      {
+        "advertise": "to draw public attention to",
+        "replace": "to put something new in place",
+        "preserve": "to keep in its current state",
+        "manage": "to direct or take care of"
+      }
+    ]
+  },
+  {
+    "id": "reverence.noun",
+    "lemma": "reverence",
+    "pos": "noun",
+    "gloss": "A deep feeling of respect, often mixed with awe.",
+    "example": "The hikers spoke with reverence about the ancient trees.",
+    "synonyms": ["respect", "veneration"],
+    "distractors": [
+      {
+        "gratitude": "thankfulness for a kindness",
+        "curiosity": "a wish to learn",
+        "nervousness": "unease about what may happen",
+        "affection": "warm fondness"
+      },
+      {
+        "loyalty": "faithfulness to someone",
+        "wonder": "amazement at something unusual",
+        "devotion": "strong commitment",
+        "approval": "agreement that something is good"
+      }
+    ]
+  },
+  {
+    "id": "rogue.noun",
+    "lemma": "rogue",
+    "pos": "noun",
+    "cue": "a person",
+    "gloss": "A dishonest person who breaks the rules.",
+    "example": "The charming rogue sold the same ticket to three customers.",
+    "synonyms": ["scoundrel", "rascal"],
+    "distractors": [
+      {
+        "stranger": "someone you do not know",
+        "rival": "a competitor",
+        "wanderer": "someone who travels without a set route",
+        "boaster": "someone who brags"
+      },
+      {
+        "leader": "one who guides others",
+        "joker": "one who likes making jokes",
+        "outsider": "someone not in the group",
+        "critic": "someone who judges quality"
+      }
+    ]
+  },
+  {
+    "id": "ruin.verb",
+    "lemma": "ruin",
+    "pos": "verb",
+    "gloss": "To damage something so badly that it loses its value.",
+    "example": "One splash of ink could ruin the finished painting.",
+    "synonyms": ["destroy", "wreck"],
+    "distractors": [
+      {
+        "change": "to make different",
+        "stain": "to leave a colored mark",
+        "weaken": "to reduce strength",
+        "drop": "to let something fall"
+      },
+      {
+        "scratch": "to make a shallow mark",
+        "bend": "to change the shape",
+        "neglect": "to fail to care for",
+        "waste": "to use carelessly"
+      }
+    ]
+  },
+  {
+    "id": "sage.adjective",
+    "lemma": "sage",
+    "pos": "adjective",
+    "cue": "advice",
+    "gloss": "Showing wisdom and good judgment.",
+    "example": "Grandma gave me sage advice about choosing a friend.",
+    "synonyms": ["wise", "sensible"],
+    "distractors": [
+      {
+        "kind": "showing care for others",
+        "detailed": "full of specific information",
+        "serious": "not joking",
+        "honest": "truthful and sincere"
+      },
+      {
+        "confident": "sure of yourself",
+        "polite": "showing good manners",
+        "familiar": "recognized from before",
+        "clever": "quick at thinking, not always wise"
+      }
+    ]
+  },
+  {
+    "id": "sentimental.adjective",
+    "lemma": "sentimental",
+    "pos": "adjective",
+    "cue": "about the past",
+    "gloss": "Strongly influenced by tender feelings or memories.",
+    "example": "I felt sentimental when I found my first pair of skates.",
+    "synonyms": ["emotional", "nostalgic"],
+    "distractors": [
+      {
+        "valuable": "worth a great deal",
+        "thoughtful": "considerate or deep in thought",
+        "gentle": "mild in manner",
+        "hopeful": "expecting a good result"
+      },
+      {
+        "historic": "important in history",
+        "lonely": "sad because of being alone",
+        "generous": "willing to give",
+        "peaceful": "calm and undisturbed"
+      }
+    ]
+  },
+  {
+    "id": "skeptical.adjective",
+    "lemma": "skeptical",
+    "pos": "adjective",
+    "gloss": "Not convinced that a claim is true.",
+    "example": "I was skeptical of the ad promising instant results.",
+    "synonyms": ["doubtful", "unconvinced"],
+    "distractors": [
+      {
+        "curious": "eager to know",
+        "careful": "acting to avoid mistakes",
+        "confused": "unable to understand",
+        "surprised": "caught off guard"
+      },
+      {
+        "disappointed": "unhappy with a result",
+        "critical": "inclined to point out faults",
+        "indifferent": "not caring either way",
+        "impatient": "unwilling to wait"
+      }
+    ]
+  },
+  {
+    "id": "skittish.adjective",
+    "lemma": "skittish",
+    "pos": "adjective",
+    "gloss": "Nervous and easily startled.",
+    "example": "The skittish rabbit jumped at the rustle of a leaf.",
+    "synonyms": ["jumpy", "nervous"],
+    "distractors": [
+      {
+        "playful": "full of fun",
+        "restless": "unable to settle down",
+        "speedy": "quick in movement",
+        "delicate": "easily damaged"
+      },
+      {
+        "curious": "eager to explore",
+        "clumsy": "awkward in movement",
+        "excited": "full of enthusiasm",
+        "watchful": "paying close attention"
+      }
+    ]
+  },
+  {
+    "id": "slander.noun",
+    "lemma": "slander",
+    "pos": "noun",
+    "gloss": "A spoken lie that harms someone’s reputation.",
+    "example": "Calling the honest cashier a thief on the radio was slander.",
+    "synonyms": ["defamation", "smear"],
+    "distractors": [
+      {
+        "criticism": "a judgment of faults",
+        "gossip": "casual talk about other people",
+        "insult": "a rude remark",
+        "complaint": "an expression of dissatisfaction"
+      },
+      {
+        "warning": "a notice of danger",
+        "rumor": "an unverified story that may be true",
+        "argument": "a disagreement",
+        "confession": "an admission of wrongdoing"
+      }
+    ]
+  },
+  {
+    "id": "stamina.noun",
+    "lemma": "stamina",
+    "pos": "noun",
+    "gloss": "The energy to keep going for a long time.",
+    "example": "The last mile of the swim tested my stamina.",
+    "synonyms": ["endurance", "staying power"],
+    "distractors": [
+      {
+        "speed": "how fast you move",
+        "balance": "the ability to stay steady",
+        "strength": "the power to exert force",
+        "skill": "ability gained through practice"
+      },
+      {
+        "quick thinking": "the ability to decide rapidly",
+        "steady aim": "the ability to point accurately",
+        "team spirit": "enthusiasm for a group",
+        "raw talent": "natural ability"
+      }
+    ]
+  },
+  {
+    "id": "stronghold.noun",
+    "lemma": "stronghold",
+    "pos": "noun",
+    "cue": "in a battle",
+    "gloss": "A well-defended place that is hard to capture.",
+    "example": "The soldiers built a stronghold on a steep hill.",
+    "synonyms": ["fortress", "citadel"],
+    "distractors": [
+      {
+        "village": "a small settlement",
+        "palace": "a grand home for royalty",
+        "border": "an edge between regions",
+        "camp": "a temporary place to stay"
+      },
+      {
+        "tower": "a tall narrow structure",
+        "capital": "a seat of government",
+        "harbor": "a sheltered place for ships",
+        "barracks": "buildings where soldiers live"
+      }
+    ]
+  },
+  {
+    "id": "succumb.verb",
+    "lemma": "succumb",
+    "pos": "verb",
+    "cue": "to pressure",
+    "gloss": "To stop resisting and give in to something.",
+    "example": "I tried not to succumb to the temptation to peek.",
+    "synonyms": ["yield", "surrender"],
+    "distractors": [
+      {
+        "react": "to respond to something",
+        "adapt": "to adjust to change",
+        "listen": "to pay attention to sound",
+        "return": "to go back"
+      },
+      {
+        "object": "to express disagreement",
+        "hesitate": "to pause in doubt",
+        "respond": "to answer or react",
+        "agree": "to share an opinion"
+      }
+    ]
+  },
+  {
+    "id": "synopsis.noun",
+    "lemma": "synopsis",
+    "pos": "noun",
+    "gloss": "A short account of the main points of a story or work.",
+    "example": "I read the synopsis before choosing a movie.",
+    "synonyms": ["summary", "outline"],
+    "distractors": [
+      {
+        "review": "an opinion about the quality",
+        "chapter": "a section of a book",
+        "title": "the name of a work",
+        "scene": "one part of a story"
+      },
+      {
+        "quotation": "someone’s exact words",
+        "introduction": "the opening section",
+        "conclusion": "the final part",
+        "comment": "a remark or opinion"
+      }
+    ]
+  },
+  {
+    "id": "timid.adjective",
+    "lemma": "timid",
+    "pos": "adjective",
+    "gloss": "Easily frightened or lacking confidence.",
+    "example": "The timid kitten hid whenever anyone knocked.",
+    "synonyms": ["shy", "fearful"],
+    "distractors": [
+      {
+        "gentle": "kind and mild",
+        "polite": "showing good manners",
+        "quiet": "making little noise",
+        "lonely": "sad because of being alone"
+      },
+      {
+        "weak": "lacking strength",
+        "careful": "acting to avoid mistakes",
+        "obedient": "willing to follow instructions",
+        "calm": "free from excitement"
+      }
+    ]
+  },
+  {
+    "id": "transgression.noun",
+    "lemma": "transgression",
+    "pos": "noun",
+    "gloss": "An act that breaks a rule or law.",
+    "example": "Crossing the starting line early was a minor transgression.",
+    "synonyms": ["violation", "offense"],
+    "distractors": [
+      {
+        "mistake": "an error, not necessarily a broken rule",
+        "penalty": "a punishment for wrongdoing",
+        "accusation": "a claim that someone did wrong",
+        "warning": "a notice of consequences"
+      },
+      {
+        "argument": "a disagreement",
+        "obstacle": "something in the way",
+        "verdict": "a decision about guilt",
+        "excuse": "a reason offered in defense"
+      }
+    ]
+  },
+  {
+    "id": "tycoon.noun",
+    "lemma": "tycoon",
+    "pos": "noun",
+    "gloss": "A wealthy and powerful business leader.",
+    "example": "The shipping tycoon owned a fleet of cargo ships.",
+    "synonyms": ["magnate", "mogul"],
+    "distractors": [
+      {
+        "merchant": "someone who trades goods",
+        "inventor": "someone who creates a new device",
+        "manager": "someone in charge of a team",
+        "banker": "someone who works in banking"
+      },
+      {
+        "investor": "someone who puts money into ventures",
+        "founder": "someone who starts an organization",
+        "heir": "someone who inherits property",
+        "broker": "someone who arranges deals"
+      }
+    ]
+  },
+  {
+    "id": "undermine.verb",
+    "lemma": "undermine",
+    "pos": "verb",
+    "cue": "trust",
+    "gloss": "To weaken something gradually, often in a hidden way.",
+    "example": "Repeated lies can undermine trust between friends.",
+    "synonyms": ["weaken", "erode"],
+    "distractors": [
+      {
+        "question": "to express doubt about",
+        "test": "to check how strong something is",
+        "hide": "to keep out of view",
+        "challenge": "to dispute or question"
+      },
+      {
+        "expose": "to reveal something",
+        "measure": "to find out how much",
+        "ignore": "to pay no attention to",
+        "limit": "to put a bound on something"
+      }
+    ]
+  },
+  {
+    "id": "verify.verb",
+    "lemma": "verify",
+    "pos": "verb",
+    "gloss": "To check and establish that something is true.",
+    "example": "Please verify the address before mailing the package.",
+    "synonyms": ["confirm", "check"],
+    "distractors": [
+      {
+        "predict": "to say what will happen",
+        "record": "to write down",
+        "announce": "to make known",
+        "assume": "to accept without evidence"
+      },
+      {
+        "explain": "to make understandable",
+        "repeat": "to say again",
+        "estimate": "to make an approximate judgment",
+        "remember": "to bring back to mind"
+      }
+    ]
+  },
+  {
+    "id": "vigilant.adjective",
+    "lemma": "vigilant",
+    "pos": "adjective",
+    "gloss": "Keeping careful watch for possible danger.",
+    "example": "The vigilant lifeguard spotted a swimmer in trouble.",
+    "synonyms": ["alert", "watchful"],
+    "distractors": [
+      {
+        "brave": "willing to face fear",
+        "worried": "anxious about what may happen",
+        "strict": "firm about rules",
+        "patient": "able to wait calmly"
+      },
+      {
+        "loyal": "faithful to a person",
+        "restless": "unable to relax",
+        "protective": "eager to keep others safe",
+        "prepared": "ready for an event"
+      }
+    ]
+  },
+  {
+    "id": "voracious.adjective",
+    "lemma": "voracious",
+    "pos": "adjective",
+    "cue": "an appetite",
+    "gloss": "Having a huge appetite for food or an activity.",
+    "example": "The voracious puppies emptied their bowls in seconds.",
+    "synonyms": ["ravenous", "insatiable"],
+    "distractors": [
+      {
+        "energetic": "full of energy",
+        "impatient": "unable to wait calmly",
+        "picky": "hard to please",
+        "noisy": "making a lot of sound"
+      },
+      {
+        "curious": "eager to learn",
+        "demanding": "requiring a lot of effort",
+        "rapid": "happening quickly",
+        "eager": "keen to begin"
+      }
+    ]
+  }
+]
