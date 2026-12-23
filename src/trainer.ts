@@ -1,4 +1,5 @@
 import type { VerbalState } from './verbal'
+import type { MathState } from './math'
 import { createEmptyCard, fsrs, Rating, type Card } from 'ts-fsrs'
 import { analogies, bySense, items, senses, type Item } from './content'
 
@@ -33,6 +34,7 @@ export interface Round {
 }
 export interface Data {
   verbal?: VerbalState
+  math?: MathState
   revision: number
   ratings: Record<string, Level>
   cards: Record<string, Card>

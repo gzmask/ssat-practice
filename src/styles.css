@@ -711,7 +711,7 @@ details[open] {
     filter: brightness(0.96);
   }
 }
-@media (max-width: 850px) {
+@media (max-width: 990px) {
   .bar {
     gap: 16px;
   }
@@ -723,11 +723,20 @@ details[open] {
   }
   nav button {
     font-size: 0.9rem;
-    padding: 8px 12px;
+    padding: 8px 10px;
   }
   .profile {
     height: 36px;
     width: 36px;
+  }
+}
+@media (min-width: 691px) and (max-width: 880px) {
+  nav button {
+    padding-inline: 8px;
+  }
+  nav svg,
+  .profile {
+    display: none;
   }
 }
 @media (max-width: 690px) {
@@ -762,7 +771,7 @@ details[open] {
     flex: 1;
     max-width: 110px;
     flex-direction: column;
-    font-size: 0.77rem;
+    font-size: clamp(0.65rem, 3.25vw, 0.77rem);
     gap: 3px;
     border-radius: 15px;
     padding: 5px;

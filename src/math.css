@@ -1,0 +1,224 @@
+.math {
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+.math .m-stack,
+.math.m-stack {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.math .m-hero {
+  position: relative;
+  background: linear-gradient(118deg, #133e35, #266454);
+  color: #fffefa;
+  padding: 28px;
+  isolation: isolate;
+}
+.m-hero h1 {
+  margin: 7px 0 16px;
+  font: 560 clamp(1.7rem, 5vw, 2.25rem)/1.1 var(--serif);
+}
+.m-hero p {
+  font-size: 0.9rem;
+}
+.m-hero svg {
+  width: 32%;
+  height: 97%;
+  position: absolute;
+  right: 2%;
+  top: 2%;
+  z-index: -1;
+}
+.math .m-check {
+  background: linear-gradient(120deg, #fffefa, #fff5de);
+  border-color: #e7d5b4;
+}
+.math h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.math h2 svg {
+  color: var(--accent);
+}
+.m-check .row b,
+.m-cue {
+  background: #faeac8;
+  border-radius: 12px;
+  color: #70491c;
+  padding: 5px 10px;
+  font-size: 0.92rem;
+}
+.m-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+}
+.math .m-mode {
+  flex-direction: column;
+  gap: 4px;
+  padding: 15px 8px;
+  font-size: 0.96rem;
+}
+.math .m-mode small {
+  font-weight: 500;
+}
+.math .m-topic {
+  width: 100%;
+  text-align: left;
+  justify-content: space-between;
+  padding: 10px 4px;
+  font-size: 0.95rem;
+  gap: 9px;
+}
+.math .m-topic small {
+  text-align: right;
+  font-weight: 500;
+}
+.math .m-topic:hover {
+  background: var(--sage);
+}
+.math select,
+.math input:not([type='checkbox']) {
+  min-width: 0;
+  width: 100%;
+  min-height: 46px;
+  border-radius: 11px;
+  border: 1px solid #a2b6ac;
+  padding: 8px;
+  background: white;
+}
+.math .m-books {
+  display: flex;
+  gap: 10px;
+}
+.math .m-books .secondary {
+  flex: 1;
+  min-height: 64px;
+  font: 600 1.4rem var(--serif);
+  border-bottom: 5px solid #d7aa67;
+}
+.math .m-books .secondary:disabled {
+  opacity: 0.55;
+}
+.math .m-lesson {
+  background: var(--sage);
+  padding: 14px;
+  border-radius: 14px;
+}
+.m-prompt {
+  font-size: 1.12rem;
+  line-height: 1.5;
+  font-weight: 530;
+}
+.m-prompt table {
+  width: 100%;
+  margin-top: 12px;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+  text-align: center;
+}
+.m-prompt th,
+.m-prompt td {
+  border: 1px solid #ced8c8;
+  padding: 6px 0;
+}
+.m-prompt th {
+  background: var(--sage);
+}
+.m-prompt .m-fan {
+  width: min(225px, 100%);
+  height: auto;
+  display: block;
+  margin: 10px auto;
+}
+.math .counts,
+.math .v-totals {
+  margin: 0;
+  text-align: center;
+}
+.math .counts div {
+  font-size: 0.83rem;
+}
+.math .counts b {
+  font-size: 1.42rem;
+}
+.math .feedback h3 {
+  margin: 5px 0 0;
+  font-size: 1.36rem;
+}
+.math .difference {
+  margin: 0;
+}
+.math .m-breakdown details {
+  margin-top: 6px;
+}
+.m-track {
+  margin-top: 8px;
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--sage);
+  height: 5px;
+}
+.m-track div {
+  background: var(--accent);
+  height: 100%;
+}
+.math .v-map button:not([aria-current]) svg {
+  color: var(--accent);
+}
+.math .v-map button {
+  font-variant-numeric: tabular-nums;
+}
+.math .v-map {
+  padding: 15px;
+}
+@media (max-width: 540px) {
+  .math .card,
+  .math .m-hero {
+    padding: 16px;
+  }
+  .math .m-hero svg {
+    width: 26%;
+    top: 10%;
+  }
+  .math .m-pair button {
+    padding: 9px 5px;
+    font-size: 0.88rem;
+    gap: 5px;
+  }
+  .math .m-pair svg {
+    width: 17px;
+  }
+  .math .m-prompt {
+    font-size: 1.02rem;
+  }
+  .m-prompt table {
+    font-size: 0.73rem;
+  }
+  .math .row h1 {
+    font-size: 1.28rem;
+  }
+  .math .secondary,
+  .math .primary {
+    padding-inline: 10px;
+  }
+  .math .counts b {
+    font-size: 1.14rem;
+  }
+  .math .counts div {
+    font-size: 0.73rem;
+  }
+}
+@media (max-width: 360px) {
+  .math .m-pair svg {
+    display: none;
+  }
+  .math .m-hero svg {
+    opacity: 0.4;
+  }
+  .math .v-kicker {
+    font-size: 0.63rem;
+  }
+}

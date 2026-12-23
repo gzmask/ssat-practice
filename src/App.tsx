@@ -1,4 +1,6 @@
 import {
+  lazy,
+  Suspense,
   useCallback,
   useEffect,
   useLayoutEffect,
@@ -13,6 +15,7 @@ import {
   Target,
   BookOpen,
   ChartNoAxesColumn,
+  Calculator,
   Check,
   CircleCheck,
   CircleHelp,
@@ -54,8 +57,12 @@ import { backup, restore, save } from './store'
 
 import Verbal, { VerbalProgress } from './VerbalPage'
 import { readPlan } from './verbal'
+import { readMathPlan } from './math'
 
-type Page = 'Practice' | 'Verbal' | 'Progress' | 'Settings'
+const MathPage = lazy(() => import('./MathPage'))
+const MathProgress = lazy(() => import('./MathPage').then((m) => ({ default: m.MathProgress })))
+
+type Page = 'Practice' | 'Verbal' | 'Math' | 'Progress' | 'Settings'
 type Update = (s: Data) => Data
 type Edit = (change: Update) => void
 type SessionProps = { s: Data; r: Round; edit: Edit }
@@ -63,6 +70,7 @@ type Start = (mode: Mode, focus?: string[]) => void
 const pages = [
   ['Practice', BookOpen],
   ['Verbal', Target],
+  ['Math', Calculator],
   ['Progress', ChartNoAxesColumn],
   ['Settings', Settings],
 ] as const
@@ -454,6 +462,9 @@ function Hub({ s, edit, start, go }: { s: Data; edit: Edit; start: Start; go: (p
           Resume {r.mode === 'check' ? 'quick check' : labels[r.mode].toLowerCase()}
         </button>
       )}
+      {action('Math Coach', 'Daily skills, transfer check and timed sections', Calculator, () =>
+        go('Math'),
+      )}
       {action('Verbal practice', 'Focus drills or a 30-minute section', Target, () => go('Verbal'))}
       {action(
         labels.review,
@@ -507,6 +518,11 @@ function Progress({ s }: { s: Data }) {
   return (
     <div className="report">
       <h1>Progress</h1>
+      {s.math && (
+        <Suspense fallback={null}>
+          <MathProgress state={s.math} />
+        </Suspense>
+      )}
       {s.verbal && <VerbalProgress v={s.verbal} />}
       <section className="card">
         <h2>Word collection</h2>
@@ -609,8 +625,10 @@ function SettingsPage({ s, edit }: { s: Data; edit: Edit }) {
       if (
         confirm(
           'Replace all progress and drafts on this device with the backup (' +
-            next.attempts.length +
-            ' answers)? This cannot be undone.',
+            (next.attempts.length +
+              (next.verbal?.past.length ?? 0) +
+              (next.math?.history.reduce((n, s) => n + s.rows.length, 0) ?? 0)) +
+            ' practice records)? This cannot be undone.',
         )
       ) {
         edit(() => next)
@@ -693,7 +711,9 @@ function SettingsPage({ s, edit }: { s: Data; edit: Edit }) {
 }
 
 export default function App({ initial }: { initial: Data }) {
-  const [page, setPage] = useState<Page>(location.hash === '#verbal' ? 'Verbal' : 'Practice')
+  const [page, setPage] = useState<Page>(
+    location.hash === '#math' ? 'Math' : location.hash === '#verbal' ? 'Verbal' : 'Practice',
+  )
   const [s, render] = useState(initial)
   const [error, setError] = useState('')
   const state = useRef(initial)
@@ -721,6 +741,9 @@ export default function App({ initial }: { initial: Data }) {
     r?.feedback,
     verbalSession?.index,
     verbalSession?.phase,
+    s.math?.session?.index,
+    s.math?.session?.rows[s.math.session.index].locked,
+    s.math?.report,
   ].join('-')
   const main = useRef<HTMLElement>(null)
   const clock = useRef(new ActiveClock())
@@ -755,6 +778,16 @@ export default function App({ initial }: { initial: Data }) {
   useEffect(() => {
     // Opening a study link in an existing tab changes only the fragment.
     function openPlan() {
+      const paper = readMathPlan(location.hash)
+      if (paper || location.hash === '#math') {
+        if (timed) checkpoint()
+        if (paper) {
+          edit((d) => ({ ...d, math: { history: [], ...d.math, paper } }))
+          history.replaceState(null, '', '#math')
+        }
+        setPage('Math')
+        return
+      }
       const plan = readPlan(location.hash)
       if (!plan && location.hash !== '#verbal') return
       if (timed) checkpoint()
@@ -776,8 +809,12 @@ export default function App({ initial }: { initial: Data }) {
           : { ...d, paused: true },
       )
     }
-    if (p === 'Verbal' || location.hash === '#verbal')
-      history.replaceState(null, '', p === 'Verbal' ? '#verbal' : location.pathname)
+    if (p === 'Verbal' || p === 'Math' || ['#verbal', '#math'].includes(location.hash))
+      history.replaceState(
+        null,
+        '',
+        p === 'Verbal' ? '#verbal' : p === 'Math' ? '#math' : location.pathname,
+      )
     setPage(p)
   }
   const start: Start = (mode, focus) => {
@@ -801,6 +838,12 @@ export default function App({ initial }: { initial: Data }) {
           Reload saved progress
         </button>
       </section>
+    )
+  else if (page === 'Math')
+    content = (
+      <Suspense fallback={<p>Opening Math Coach…</p>}>
+        <MathPage state={s.math} edit={edit} />
+      </Suspense>
     )
   else if (page === 'Verbal') content = <Verbal state={s.verbal} edit={edit} />
   else if (page === 'Progress') content = <Progress s={s} />
@@ -827,7 +870,7 @@ export default function App({ initial }: { initial: Data }) {
       <Header page={page} go={go} />
       <main tabIndex={-1} ref={main}>
         {content}
-        {page !== 'Practice' && page !== 'Verbal' && (
+        {page !== 'Practice' && page !== 'Verbal' && page !== 'Math' && (
           <button className="quiet" onClick={() => go('Practice')}>
             <ArrowLeft />
             Back to practice

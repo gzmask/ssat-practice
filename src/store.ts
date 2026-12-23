@@ -1,5 +1,6 @@
 import { openDB } from 'idb'
 import { verbalSchema } from './verbal'
+import { mathSchema } from './math'
 import { z } from 'zod'
 import { bySense, items } from './content'
 import { initial, ratingFor, type Data } from './trainer'
@@ -76,6 +77,7 @@ const format = z.strictObject({
   data: z.strictObject({
     revision: count,
     verbal: verbalSchema.optional(),
+    math: mathSchema.optional(),
     ratings: z.record(sense, z.enum(['unsure', 'new', 'known'])),
     cards: z.record(sense, card),
     attempts: z.array(attempt),
