@@ -25,6 +25,12 @@ The repo deploys itself to **https://gzmask.github.io/ssat-practice/** via `.git
 
 Notes: the site itself is public (no login), so treat the word list and UI as publicly readable even though the repository can stay private. Progress and drafts never leave the device. The deploy path comes from `.env.production` (`VITE_BASE=/ssat-practice/`); if you rename the repository, update that file or assets will 404. LAN previews below remain useful for quick testing without pushing.
 
+## One-tap update or repair
+
+While online, open **[Update Wordtrail](https://gzmask.github.io/ssat-practice/upgrade/)** in the **same browser and profile** you use to study. Or use **Settings → Update Wordtrail** inside the installed app. To open Math directly after updating, use [upgrade/#math](https://gzmask.github.io/ssat-practice/upgrade/#math). No developer tools, cache clearing, backup restoration or reinstallation needed. A browser tab cannot update an isolated Home Screen app’s separate storage.
+
+The standalone `upgrade/` page is outside the offline cache. It checks the release ID, requests a fresh service worker, verifies its version and waits for it to control the page before reopening Wordtrail. On the current release it refreshes the offline files instead. The worker ships its own matching HTML and reloads assets without using the browser HTTP cache. It never clears IndexedDB or local storage. Other open tabs are not forcibly reloaded; reopen those when convenient. Timed rounds keep their original deadline. If the update fails, reconnect and retry. Use the production build on HTTPS or localhost, not the development server.
+
 ## Open on an iPad or phone
 
 1. Connect the Mac and device to the same trusted home Wi-Fi. From the app folder, after installation, run **`npm run ipad`**. This builds the app and serves the production files on the Mac’s `en0` address, port 4175. Allow incoming connections on the private network if macOS asks.
@@ -48,7 +54,7 @@ WORDTRAIL_CERT_DIR="$CERTS" npm run ipad
 
 With `mkcert`, transfer **only** the public `rootCA.pem` from its printed CA directory to your own device via a trusted channel. Never share `rootCA-key.pem` or the server private key. Install the downloaded profile in Settings and enable full trust under General → About → Certificate Trust Settings. Trusting a CA is device-wide; only do this for a CA you control and protect. Remove that profile when no longer needed. Reissue the certificate if the Mac IP changes.
 
-Open `https://YOUR_MAC_IP:4175/` without warnings. Optionally use Share → Add to Home Screen. Open in the mode you plan to use while still connected. Check **Settings → On this device** for “Ready for offline practice,” then test by disconnecting and reloading. The production build caches the shell, questions, fonts and illustrations together. For an update, reconnect, visit the site, then close all its tabs and reopen so the new worker can take over.
+Open `https://YOUR_MAC_IP:4175/` without warnings. Optionally use Share → Add to Home Screen. Open in the mode you plan to use while still connected. Check **Settings → On this device** for “Ready for offline practice,” then test by disconnecting and reloading. The production build caches the shell, questions, fonts and illustrations together. For an immediate update, reconnect and choose **Settings → Update Wordtrail**.
 
 **Storage is per device, browser and origin**, including protocol, host and port. A Home Screen app may also have its own storage. The Mac will not automatically see iPad scores. Check Progress on the study device or move a backup. Before changing addresses, switching from HTTP to HTTPS, changing browsers or clearing data, use Settings → Save backup. Avoid private browsing. There is no cloud recovery.
 

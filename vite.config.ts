@@ -37,18 +37,23 @@ export default defineConfig(({ mode }) => {
           }))
           writeFileSync(manifestPath, JSON.stringify(manifest, null, 2))
           const urls = readdirSync(root, { recursive: true, encoding: 'utf8' })
-            .filter((p) => p !== 'sw.js' && p.includes('.'))
+            // The rescue path must never depend on the installed app or its cache.
+            .filter((p) => p !== 'sw.js' && !p.startsWith('upgrade/') && p.includes('.'))
             .sort()
           const hash = createHash('sha256')
           const worker = readFileSync('src/worker.js', 'utf8')
           hash.update(worker)
           for (const file of urls) hash.update(file).update(readFileSync(join(root, file)))
+          const version = hash.digest('hex').slice(0, 16)
+          const shell = readFileSync(join(root, 'index.html'), 'utf8')
+          writeFileSync(join(root, 'upgrade', 'release.json'), JSON.stringify({ version }))
           writeFileSync(
             join(root, 'sw.js'),
             worker
-              .replace('__VERSION__', hash.digest('hex').slice(0, 16))
+              .replace('__VERSION__', version)
               .replace('__BASE__', base)
-              .replace("'__FILES__'", JSON.stringify(urls.map((p) => base + p))),
+              .replace("'__FILES__'", JSON.stringify(urls.map((p) => base + p)))
+              .replace("'__SHELL__'", () => JSON.stringify(shell)),
           )
         },
       },

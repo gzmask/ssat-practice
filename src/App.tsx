@@ -685,6 +685,11 @@ function SettingsPage({ s, edit }: { s: Data; edit: Edit }) {
             : 'Offline mode needs a production build on HTTPS or localhost.'}{' '}
           Save a backup before changing browsers or clearing site data.
         </p>
+        {import.meta.env.PROD && 'serviceWorker' in navigator && (
+          <a className="secondary" href={import.meta.env.BASE_URL + 'upgrade/'}>
+            Update Wordtrail
+          </a>
+        )}
         <div className="files">
           <button className="secondary" onClick={download}>
             <Download />

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#174e3e" />
+    <title>Update Wordtrail</title>
+    <style>
+      body {
+        margin: 0;
+        display: grid;
+        min-height: 100svh;
+        place-items: center;
+        background: #f8f8f2;
+        color: #203b33;
+        font:
+          1.05rem/1.5 system-ui,
+          sans-serif;
+      }
+      main {
+        width: min(26rem, 80%);
+        padding: 1.5rem;
+        border: 1px solid #dce2d7;
+        border-radius: 24px;
+        background: #fffefa;
+      }
+      h1 {
+        margin: 0;
+        font:
+          bold 1.8rem Georgia,
+          serif;
+        color: #174e3e;
+      }
+      small {
+        display: block;
+        color: #586b63;
+      }
+      button {
+        background: #174e3e;
+        color: white;
+        font: inherit;
+        padding: 0.8rem;
+        border: 0;
+        border-radius: 12px;
+        width: 100%;
+        margin-top: 1.2rem;
+      }
+      a {
+        color: #174e3e;
+        display: inline-block;
+        padding: 0.8rem 0;
+      }
+    </style>
+    <script defer src="./upgrade.js"></script>
+  </head>
+  <body>
+    <main>
+      <h1>Updating Wordtrail</h1>
+      <p role="status">Checking for the latest version…</p>
+      <small>Keep this page open. Your answers, drafts and study plans stay on this device.</small>
+      <div hidden>
+        <button>Try again</button>
+        <a href="../">Back to Wordtrail</a>
+      </div>
+    </main>
+  </body>
+</html>
